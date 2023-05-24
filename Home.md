@@ -1,5 +1,5 @@
-# A hands-on guide to using the MPRemote Visual Studio Code extension
-This is a tutorial designed to show you how to use the MPRemote VS Code extension. Installation is not covered here. For that, see the [README](https://github.com/DavesCodeMusings/mpremote-vscode#readme)
+# Using the MPRemote Visual Studio Code extension
+This is a hands-on tutorial designed to show you how to use the MPRemote VS Code extension. Installation is not covered here. For that, see the [README](https://github.com/DavesCodeMusings/mpremote-vscode#readme)
 
 ## Prerequisites
 To follow along with the tutorial, you'll need the following:
