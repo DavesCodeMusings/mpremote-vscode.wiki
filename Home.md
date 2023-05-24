@@ -201,7 +201,17 @@ Keep in mind...
 * You can cancel the `rm` command by pressing ESC when the selection list comes up.
 * You will also be prompted to confirm the delete.
 
-### More to come.
+## Creating new directories
+The 'mkdir' command can be used to create a new directory. You know how it works by now. Press CTRL + SHIFT + P and type mkdir to access the command from the palette. You'll be prompted for the name of the new directory.
+
+Keep in mind the new directory will be created under the current directory and you can only create one level of new directory at a time. So if you wanted to create /temp/test, you'd do it like this:
+
+* Use `mkdir` to create /temp
+* Use `mkdir` again, this time entering /temp/test
+
+Don't forget to use `chdir` before uploading.
 
 ## A sample workflow
-You've just received a shiny new ESP32, flashed it with the latest MicroPython release, and you're ready to start writing some code. Plug your device in to a USB port and open up VS Code.
+You've just opened the mailbox to find a shiny new ESP32 and you're anxious to start writing some code. Plug your device in to a USB port and open up VS Code. The following scenario will show you how to create a small REST API on an ESP32 using VS Code extensions and the techniques you learned above.
+
+### More to come...
