@@ -152,7 +152,7 @@ ls :/
 
 But, how do you see what's in the /lib directory. The answer is to use the `chdir` command.
 
-## Changing Directory
+## Changing directory
 You might think it's silly to have a section on changing directories. After all, it's a pretty basic concept. But there are some differences to be aware of.
 
 1. Nothing changes on the microcontroller. The only thing that changes is the path the VS Code extension uses when it constructs remote file names.
