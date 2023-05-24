@@ -51,7 +51,27 @@ ls :/
          149 boot.py
 ```
 
-There's boot.py, but what's in it? To find out, we need to download it from the microcontroller to the host system.
+There's boot.py, but what's in it?
+
+## Display file contents
+MPRemote has a `cat` command that you can use to show what's in a file.
+
+Press CTRL + SHIFT + P and type _cat_
+
+You'll be prompted with a list of files on the microcontroller's flash filesystem. Choose boot.py from the list and watch the VS Code terminal window.
+
+```
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs cat /boot.py
+# This file is executed on every boot (including wake-boot from deepsleep)
+#import esp
+#esp.osdebug(None)
+#import webrepl
+#webrepl.start()
+```
+
+This is the standard boot.py on a fresh installation of MicroPython on ESP32. Everything's commented out.
+
+You can't edit the file directly on the microcontroller, but you can download it to the development host and open it in VS Code to make the changes.
 
 ## Downloading files from the microcontroller
 By now, you probably know we're going to access the command palette, so go ahead and press CTRL + SHIFT + P and start typing _download_ at the prompt.
@@ -60,7 +80,7 @@ By now, you probably know we're going to access the command palette, so go ahead
 >MPRemote: Download file from remote filesystem
 ```
 
-Select the command and you'll be shown a list of files on the microcontroller. Unlike the `ls` command in the previous example, this time the files on the microcontroller will be shown in a selection list at the top of the VS Code window. Go ahead and choose boot.py.
+Select the download command and you'll be shown a list of files on the microcontroller. Unlike the `ls` command in a previous example, this time the files on the microcontroller will be shown in a selection list at the top of the VS Code window. Go ahead and choose boot.py.
 
 After selecting boot.py, you'll be presented with a directory chooser dialog box. This is the filesystem on the local machine. Browse to the directory where you want to put the file and click Select. The file will be downloaded from the microcontroller onto the host where VS Code is running. In the VS Code terminal window, you'll see the MPRemote command that was run to do it.
 
