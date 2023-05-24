@@ -54,9 +54,7 @@ ls :/
 There's boot.py, but what's in it?
 
 ## Display file contents
-MPRemote has a `cat` command that you can use to show what's in a file.
-
-Press CTRL + SHIFT + P and type _cat_
+MPRemote has a `cat` command that you can use to show what's in a file. Press CTRL + SHIFT + P and type _cat_
 
 You'll be prompted with a list of files on the microcontroller's flash filesystem. Choose boot.py from the list and watch the VS Code terminal window.
 
