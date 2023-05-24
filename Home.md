@@ -18,7 +18,7 @@ Here are two ways you can access the MPRemote `devs` command to scan for the mic
 Press CTRL + SHIFT + P and type _MPRemote_ to select from the list of choices...
  
 ```
->MPRemote: Scan for Devices
+>MPRemote: Scan for attached devices (devs)
 ```
 
 Or type the shortcut at the command palette prompt...
@@ -38,7 +38,7 @@ COM7 ABCD1234DEF056789ABCD1234DEF0567 10c4:ea60 Silicon Labs None
 A fresh installation of MicroPython will come with a boot.py file in the root directory. Try using the MPRemote extension's `ls` command to verify this.
 
 ```
->MPRemote: List Files (ls)
+>MPRemote: List files on remote filesystem (ls)
 ```
 
 Run the command and watch the terminal window.
@@ -55,7 +55,7 @@ There's boot.py, but what's in it? To find out, we need to download it from the 
 By now, you probably know we're going to access the command palette, so go ahead and press CTRL + SHIFT + P and start typing _download_ at the prompt.
 
 ```
->MPRemote: Download File to Local Direcctory
+>MPRemote: Download file from remote filesystem
 ```
 
 Select the command and you'll be shown a list of files on the microcontroller. Unlike the `ls` command in the previous example, this time the files on the microcontroller will be shown in a selection list at the top of the VS Code window. Go ahead and choose boot.py.
