@@ -218,7 +218,6 @@ ls :/lib
        13964 atto.py
         5862 command.py
         5063 text_buffer.py
-       16114 thimble.py
           85 version.py
 ```
 
@@ -239,17 +238,21 @@ Here's an example of the terminal window after changing directory to /lib and re
 ```
 PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs ls /lib 
 ls :/lib
-       16114 thimble.py
+        8610 ansi.py
+       13964 atto.py
+        5862 command.py
+        5063 text_buffer.py
           85 version.py
 PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs rm /lib/version.py
 rm :/lib/version.py
 ```
 
 ## Creating new directories
-The 'mkdir' command can be used to create a new directory. You know how it works by now. Press CTRL + SHIFT + P and type mkdir to access the command from the palette. You'll be prompted for the name of the new directory.
+The 'mkdir' command can be used to create a new directory. You know how it works by now. Press CTRL + SHIFT + P and type _mkdir_ to access the command from the palette. You'll be prompted for the name of the new directory.
 
 Keep in mind the new directory will be created under the current directory and you can only create one level of new directory at a time. So if you wanted to create /temp/test, you'd do it like this:
 
+* USe `chdir` to get to the / directory
 * Use `mkdir` to create /temp
 * Use `mkdir` again, this time entering /temp/test
 
