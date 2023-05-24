@@ -146,7 +146,7 @@ Not every bit of code on you microcontroller needs to be written by you. Many ti
 
 > mip stands for 'mip installs packages'. Another fine example of the recursive acronym tradition.
 
-By this point in the tutorial, I'm guessing I don't even have to tell you how to access `mip` from within VS Code. (It's CTRL + SHIFT + P, mip in case you weren't paying attention.) All you really need to know is the source of the package. Here's an example:
+By this point in the tutorial, I'm guessing I don't even have to tell you how to access `mip` from within VS Code. (It's CTRL + SHIFT + P, _mip_ in case you weren't paying attention.) All you really need to know is the source of the package. Here's an example:
 
 ```
 github:DavesCodeMusings/thimble
