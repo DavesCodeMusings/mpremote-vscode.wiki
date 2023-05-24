@@ -87,9 +87,10 @@ PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs cp ':/boot.py' 'c:\Users\Da
 cp :/boot.py c:\Users\Dave\Desktop\ESP Labs\boot.py
 ```
 
-Verify that the file was downloaded by opening it in VS Code (either File > Open File or CTRL + O will do it.) Now you can use VS Code to edit the file as you see fit.
+## Making changes using VS Code
+Open boot.py in VS Code (either File > Open File or CTRL + O will do it.) The default boot.py has example MicroPython code, but it's all commented out. Let's add a simple print statement with the classic Hello World! message.
 
-The default boot.py has example MicroPython code, but it's all commented out. Let's add a simple print statement with the classic Hello World! message. The new boot.py will look something like this:
+The new boot.py will look something like this:
 
 ```
 # This file is executed on every boot (including wake-boot from deepsleep)
@@ -102,7 +103,7 @@ print("Hello World!")
 
 >The example above is from MicroPython on an ESP32 microcontroller. Yours may look slightly different, but as long as you have the print() statement, that's what's important.
 
-Hello World is not a very challenging program to write, but you might want to test it before you overwrite the existing boot.py. We'll do that next.
+But so far, the changes are only on the copy that's saved on the development host.
 
 ## Running a program from the editor
 You don't need to upload the modified boot.py to see the Hello World! message. All you have to do is save it locally and use the MPRemote `run` command to see the result in the VS Code terminal window.
@@ -127,7 +128,7 @@ Save the file locally, but don't upload it. Use the MPRemote `run` command to te
 At this point, you could use the `ls` command to verify the file was not uploaded to the microcontroller, or you could take my word for it. (Go ahead and check. I won't be offended.)
 
 ## Uploading files from the development host
-Once you've edited a file and tested it, the next logical step is to upload it to the microcontroller. You can do that with the MPRemote `cp` command. You've probably already guessed it's CTRL + SHIFT + P and then typing cp. But, there are a few things to watch out for.
+Once you've edited a file and tested it, the next logical step is to upload it to the microcontroller. You can do that with the MPRemote `cp` command. You've probably already guessed it's CTRL + SHIFT + P and then typing _cp_. But, there are a few things to watch out for.
 
 1. You don't get to choose the destination file name. Whatever the file is called on the development host is the name it'll have on the microcontroller.
 2. If the file already exists on the microcontroller, it will be overwritten. Not a problem for new files, but be careful with boot.py and other important files.
