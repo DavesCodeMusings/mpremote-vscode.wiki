@@ -37,7 +37,7 @@ COM7 ABCD1234DEF056789ABCD1234DEF0567 10c4:ea60 Silicon Labs None
 ## List files on the microcontroller
 A fresh installation of MicroPython will come with a boot.py file in the root directory. Try using the MPRemote extension's `ls` command to verify this.
 
-Start by pressing CTRL + SHIFT + P and then type ls.
+Start by pressing CTRL + SHIFT + P and then type _ls_.
 
 ```
 >MPRemote: List files on remote filesystem (ls)
