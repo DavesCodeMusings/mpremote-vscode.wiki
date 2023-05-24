@@ -186,5 +186,20 @@ ls :/lib
 This is the directory the MPRemote extension will remember for the microcontroller. Any uploads, downloads, or listing of files will be relative to this directory. Go ahead and use the `cp` command to upload version.py to the /lib directory and then verify it using `ls`.
 
 ```
-
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs cp 'c:\Users\Dave\Desktop\ESP Labs\version.py' ':/lib/version.py'
+cp c:\Users\Dave\Desktop\ESP Labs\version.py :/lib/version.py
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs ls /lib
+ls :/lib
+       16114 thimble.py
+          85 version.py
 ```
+
+But, this was just an example. version.py isn't a MicroPython module, so it doesn't belong in /lib. In the next section, we'll delete it.
+
+## Removing files
+Removing files is done with the `rm` command. You'll be prompted to choose from a list of files gathered from the current working directory on the microcontroller (either the filesystem root or the result of your last `chdir`).
+
+Keep in mind...
+* There is no recycle bin. When it's deleted, it's gone.
+* You can cancel the `rm` command by pressing ESC when the selection list comes up.
+* You will also be prompted to confirm the delete.
