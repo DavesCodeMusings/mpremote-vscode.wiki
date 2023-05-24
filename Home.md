@@ -87,7 +87,7 @@ Hello World is not a very challenging program to write, but you might want to te
 ## Running a program from the editor
 You don't need to upload the modified boot.py to see the Hello World! message. All you have to do is save it locally and use the MPRemote `run` command to see the result in the VS Code terminal window.
 
-It'll look something like this:
+Start by accessing the VS Code command palette (CTRL + SHIFT + P) then find the `run` command and select it. The terminal window will look something like this:
 
 ```
 PS C:\Users\Dave> py.exe -m mpremote connect COM7 run 'c:\Users\Dave\Desktop\ESP Labs\boot.py'
