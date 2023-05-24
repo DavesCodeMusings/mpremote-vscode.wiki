@@ -201,6 +201,19 @@ Keep in mind...
 * You can cancel the `rm` command by pressing ESC when the selection list comes up.
 * You will also be prompted to confirm the delete.
 
+You can access the `rm` command using the VS Code command palette and the shortcut name rm.
+
+Here's an example of the terminal window after changing directory to /lib and removing version.py.
+
+```
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs ls /lib 
+ls :/lib
+       16114 thimble.py
+          85 version.py
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs rm /lib/version.py
+rm :/lib/version.py
+```
+
 ## Creating new directories
 The 'mkdir' command can be used to create a new directory. You know how it works by now. Press CTRL + SHIFT + P and type mkdir to access the command from the palette. You'll be prompted for the name of the new directory.
 
