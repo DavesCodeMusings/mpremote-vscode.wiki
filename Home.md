@@ -56,3 +56,31 @@ There's boot.py, but what's in it? To find out, we need to download it from the 
 
 ## Downloading files from the microcontroller
 By now, you probably know we're going to access the command palette, so go ahead and press CTRL + SHIFT + P and start typing _download_ at the prompt.
+
+```
+>MPRemote: Download File to Local Direcctory
+```
+
+You'll then be shown a list of files on the microcontroller. Unlike the `ls` command in the previous example, this time the files on the microcontroller will be shown in a selection list at the top of the VS Code window. Go ahead and choose boot.py.
+
+After selecting boot.py, you'll be presented with a directory chooser dialog box. This is the filesystem on the local machine. Browse to the directory where you want to put the file and click Select. The file will be downloaded from the microcontroller onto the host where VS Code is running.
+
+Verify that the file was downloaded by opening it in VS Code (either File > Open File or CTRL + O will do it.) Now you can use VS Code to edit the file as you see fit.
+
+The default boot.py has example MicroPython code, but it's all commented out. Let's add a simple print statement with the classic Hello World! message. The new boot.py will look something like this:
+
+```
+# This file is executed on every boot (including wake-boot from deepsleep)
+#import esp
+#esp.osdebug(None)
+#import webrepl
+#webrepl.start()
+print("Hello World!")
+```
+
+>The example above is from MicroPython on an ESP32 microcontroller. Yours may look slightly different, but as long as you have the print() statement, that's what's important.
+
+Hello World is not a very challenging program to write, but you might want to test it before you overwrite the existing boot.py. We'll do that next.
+
+## Running a program from the editor
+
