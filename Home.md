@@ -156,7 +156,7 @@ But, how do you see what's in the /lib directory. The answer is to use the `chdi
 You might think it's silly to have a section on changing directories. After all, it's a pretty basic concept. But there are some differences to be aware of.
 
 1. Nothing changes on the microcontroller. The only thing that changes is the path the VS Code extension uses when it constructs remote file names.
-2. Nothing changes on the development host. It doesn't matter if you local copy of the file is in C:\Temp or on your Desktop, it will get uploaded using the path remembered by the VS Code extension.
+2. Only the file name from the development host is used. It doesn't matter if your local copy of the file is in C:\ESP, C:\ESP\lib, or on your Desktop, it will get uploaded using the path remembered by the VS Code extension.
 
 Let's look at an example using the version.py sample program we created previously. When it was uploaded, it went into the root of the filesystem.
 
