@@ -10,7 +10,7 @@ To follow along with the tutorial, you'll need the following:
 
 This tutorial was written using an ESP32 microcontroller and MicroPython 1.20
 
-### Scanning for devices
+## Scanning for devices
 All of the MPRemote extension's functionality can be accessed from the VS Code command palette. Just press CTRL + SHIFT + P to access the command palette prompt. You can start typing _MPRemote_ to see all the functions available to you, or you can type a specific shortcut.
 
 Here are two ways you can access the MPRemote `devs` command to scan for the microcontroller's serial port:
