@@ -58,7 +58,7 @@ By now, you probably know we're going to access the command palette, so go ahead
 >MPRemote: Download File to Local Direcctory
 ```
 
-You'll then be shown a list of files on the microcontroller. Unlike the `ls` command in the previous example, this time the files on the microcontroller will be shown in a selection list at the top of the VS Code window. Go ahead and choose boot.py.
+Select the command and you'll be shown a list of files on the microcontroller. Unlike the `ls` command in the previous example, this time the files on the microcontroller will be shown in a selection list at the top of the VS Code window. Go ahead and choose boot.py.
 
 After selecting boot.py, you'll be presented with a directory chooser dialog box. This is the filesystem on the local machine. Browse to the directory where you want to put the file and click Select. The file will be downloaded from the microcontroller onto the host where VS Code is running. In the VS Code terminal window, you'll see the MPRemote command that was run to do it.
 
