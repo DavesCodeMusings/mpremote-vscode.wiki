@@ -94,7 +94,7 @@ PS C:\Users\Dave> py.exe -m mpremote connect COM7 run 'c:\Users\Dave\Desktop\ESP
 Hello World!
 ```
 
-You can do this with newly created files, too. It doesn't have to be something you downloaded from the microcontroller. Open a new VS Code file (File > New or CTRL + N). Use the following code to test:
+You can do this with newly created files, too. It doesn't have to be something you downloaded from the microcontroller. Open a new VS Code file (File > New or CTRL + N). Paste the following code into the editor window to test:
 
 ```
 from os import uname
