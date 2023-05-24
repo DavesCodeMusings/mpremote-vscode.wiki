@@ -149,16 +149,19 @@ Not every bit of code on you microcontroller needs to be written by you. Many ti
 By this point in the tutorial, I'm guessing I don't even have to tell you how to access `mip` from within VS Code. (It's CTRL + SHIFT + P, _mip_ in case you weren't paying attention.) All you really need to know is the source of the package. Here's an example:
 
 ```
-github:DavesCodeMusings/thimble
+github:DavesCodeMusings/repl-buddy
 ```
 
 Run the `mip` command inside VS Code and enter the package name shown above when prompted. Look in your terminal window and you'll see the package was downloaded into the /lib directory.
 
 ```
-PS C:\Users\Dave> py.exe -m mpremote connect COM7 mip install github:DavesCodeMusings/thimble
-Install github:DavesCodeMusings/thimble
-Installing github:DavesCodeMusings/thimble/package.json to /lib
-Installing: /lib/thimble.py
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 mip install github:DavesCodeMusings/repl-buddy
+Install github:DavesCodeMusings/repl-buddy
+Installing github:DavesCodeMusings/repl-buddy/package.json to /lib
+Installing: /lib/ansi.py
+Installing: /lib/command.py
+Installing: /lib/text_buffer.py
+Installing: /lib/atto.py
 Done
 ```
 
@@ -196,18 +199,25 @@ But, it could go into another directory if you want. Here's how:
 3. Notice the output in the terminal window showing you what's in the directory.
 
 ```
-PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs ls /lib 
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs ls /lib
 ls :/lib
-       16114 thimble.py
+        8610 ansi.py
+       13964 atto.py
+        5862 command.py
+        5063 text_buffer.py
 ```
 
-This is the directory the MPRemote extension will remember for the microcontroller. Any uploads, downloads, or listing of files will be relative to this directory. Go ahead and use the `cp` command to upload version.py to the /lib directory and then verify it using `ls`.
+After changing directory to /lib, this is the directory the MPRemote extension will remember for the microcontroller. Any uploads, downloads, or listing of files will be relative to this directory. Go ahead and use the `cp` command to upload version.py and then verify it's in the /lib directory using `ls`.
 
 ```
 PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs cp 'c:\Users\Dave\Desktop\ESP Labs\version.py' ':/lib/version.py'
 cp c:\Users\Dave\Desktop\ESP Labs\version.py :/lib/version.py
 PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs ls /lib
 ls :/lib
+        8610 ansi.py
+       13964 atto.py
+        5862 command.py
+        5063 text_buffer.py
        16114 thimble.py
           85 version.py
 ```
