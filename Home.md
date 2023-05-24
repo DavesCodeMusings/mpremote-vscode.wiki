@@ -203,3 +203,5 @@ Keep in mind...
 * There is no recycle bin. When it's deleted, it's gone.
 * You can cancel the `rm` command by pressing ESC when the selection list comes up.
 * You will also be prompted to confirm the delete.
+
+### More to come.
