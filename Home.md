@@ -18,13 +18,13 @@ All of the MPRemote extension's functionality can be accessed from the VS Code c
 
 Here are two ways you can access the MPRemote `devs` command to scan for the microcontroller's serial port:
 
-Type _MPRemote_ and select from the list of choices...
+Press CTRL + SHIFT + P and type _MPRemote_ to select from the list of choices...
  
 ```
 >MPRemote: Scan for Devices
 ```
 
-Or type the shortcut...
+Or type the shortcut at the command palette prompt...
 
 ```
 >devs
@@ -37,7 +37,7 @@ PS C:\Users\Dave> py.exe -m mpremote devs
 COM7 ABCD1234DEF056789ABCD1234DEF0567 10c4:ea60 Silicon Labs None
 ```
 
-## List files on the device
+## List files on the microcontroller
 A fresh installation of MicroPython will come with a boot.py file in the root directory. Try using the MPRemote extension's `ls` command to verify this.
 
 ```
@@ -51,3 +51,8 @@ PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs ls /
 ls :/
          149 boot.py
 ```
+
+There's boot.py, but what's in it? To find out, we need to download it from the microcontroller to the host system.
+
+## Downloading files from the microcontroller
+By now, you probably know we're going to access the command palette, so go ahead and press CTRL + SHIFT + P and start typing _download_ at the prompt.
