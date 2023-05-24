@@ -222,7 +222,7 @@ Keep in mind the new directory will be created under the current directory and y
 * Use `mkdir` to create /temp
 * Use `mkdir` again, this time entering /temp/test
 
-Don't forget to use `chdir` before uploading.
+Now you can use the `cp` command to upload version.py into /temp/test, but don't forget to use `chdir` before you do.
 
 ## A sample workflow
 You've just opened the mailbox to find a shiny new ESP32 and you're anxious to start writing some code. Plug your device into a USB port and open up VS Code. The following scenario will show you how to create a small REST API on an ESP32 using VS Code extensions and the techniques you learned above.
