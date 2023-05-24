@@ -63,7 +63,12 @@ By now, you probably know we're going to access the command palette, so go ahead
 
 You'll then be shown a list of files on the microcontroller. Unlike the `ls` command in the previous example, this time the files on the microcontroller will be shown in a selection list at the top of the VS Code window. Go ahead and choose boot.py.
 
-After selecting boot.py, you'll be presented with a directory chooser dialog box. This is the filesystem on the local machine. Browse to the directory where you want to put the file and click Select. The file will be downloaded from the microcontroller onto the host where VS Code is running.
+After selecting boot.py, you'll be presented with a directory chooser dialog box. This is the filesystem on the local machine. Browse to the directory where you want to put the file and click Select. The file will be downloaded from the microcontroller onto the host where VS Code is running. In the VS Code terminal window, you'll see the MPRemote command that was run to do it.
+
+```
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs cp ':/boot.py' 'c:\Users\Dave\Desktop\ESP Labs\boot.py'
+cp :/boot.py c:\Users\Dave\Desktop\ESP Labs\boot.py
+```
 
 Verify that the file was downloaded by opening it in VS Code (either File > Open File or CTRL + O will do it.) Now you can use VS Code to edit the file as you see fit.
 
@@ -83,4 +88,103 @@ print("Hello World!")
 Hello World is not a very challenging program to write, but you might want to test it before you overwrite the existing boot.py. We'll do that next.
 
 ## Running a program from the editor
+You don't need to upload the modified boot.py to see the Hello World! message. All you have to do is save it locally and use the MPRemote `run` command to see the result in the VS Code terminal window.
 
+It'll look something like this:
+
+```
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 run 'c:\Users\Dave\Desktop\ESP Labs\boot.py'
+Hello World!
+```
+
+You can do this with newly created files, too. It doesn't have to be something you downloaded from the microcontroller. Open a new VS Code file (File > New or CTRL + N). Use the following code to test:
+
+```
+from os import uname
+version = "MicroPython:{:>8s}".format(uname()[2])
+print(version)
+```
+
+Save the file locally, but don't upload it. Use the MPRemote `run` command to test it (CTRL + SHIFT + P, run). You should see the version of MicroPython displayed in the VS Code terminal window just like you saw Hello World.
+
+At this point, you could use the `ls` command to verify the file was not uploaded to the microcontroller, or you could take my word for it. (Go ahead and check. I won't be offended.)
+
+## Uploading files from the development host
+Once you've edited a file and tested it, the next logical step is to upload it to the microcontroller. You can do that with the MPRemote `cp` command. You've probably already guessed it's CTRL + SHIFT + P and then typing cp. But, there are a few things to watch out for.
+
+1. You don't get to choose the destination file name. Whatever the file is called on the development host is the name it'll have on the microcontroller.
+2. If the file already exists on the microcontroller, it will be overwritten. Not a problem for new files, but be careful with boot.py and other important files.
+3. The file will go into the root directory of the microcontroller's filesystem unless you change directory first.
+
+Other than that, it's just a matter of watching the VS Code terminal window to see what's going on.
+
+```
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs cp 'c:\Users\Dave\Desktop\ESP Labs\version.py' ':/version.py'
+cp c:\Users\Dave\Desktop\ESP Labs\version.py :/version.py
+```
+
+## Installing modules with mip
+Not every bit of code on you microcontroller needs to be written by you. Many times you'll want to use code in modules developed for MicroPython. MPRemote introduced the `mip` command and the MPRemote VS Code extension lets you access it with the command palette.
+
+> mip stands for 'mip installs packages'. Another fine example of the recursive acronym tradition.
+
+By this point in the tutorial, I'm guessing I don't even have to tell you how to access `mip` from within VS Code. (It's CTRL + SHIFT + P, mip in case you weren't paying attention.) All you really need to know is the source of the package. Here's an example:
+
+```
+github:DavesCodeMusings/thimble
+```
+
+Run the `mip` command inside VS Code and enter the package name shown above when prompted. Look in your terminal window and you'll see the package was downloaded into the /lib directory.
+
+```
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 mip install github:DavesCodeMusings/thimble
+Install github:DavesCodeMusings/thimble
+Installing github:DavesCodeMusings/thimble/package.json to /lib
+Installing: /lib/thimble.py
+Done
+```
+
+Run the `ls` command and you'll see the /lib directory was added to your microcontroller's filesystem.
+
+```
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs ls /
+ls :/
+         149 boot.py
+           0 lib/
+```
+
+But, how do you see what's in the /lib directory. The answer is to use the `chdir` command.
+
+## Changing Directory
+You might think it's silly to have a section on changing directories. After all, it's a pretty basic concept. But there are some differences to be aware of.
+
+1. Nothing changes on the microcontroller. The only thing that changes is the path the VS Code extension uses when it constructs remote file names.
+2. Nothing changes on the development host. It doesn't matter if you local copy of the file is in C:\Temp or on your Desktop, it will get uploaded using the path remembered by the VS Code extension.
+
+Let's look at an example using the version.py sample program we created previously. When it was uploaded, it went into the root of the filesystem.
+
+```
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs ls /
+ls :/
+         149 boot.py
+           0 lib/
+          85 version.py
+```
+
+But, it could go into another directory if you want. Here's how:
+
+1. Find the `chdir` command in the VS Code command palette.
+2. Choose the /lib directory from the selection list.
+3. Notice the output in the terminal window showing you what's in the directory.
+
+```
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs ls /lib 
+ls :/lib
+       16114 thimble.py
+```
+
+This is the directory the MPRemote extension will remember for the microcontroller. Any uploads, downloads, or listing of files will be relative to this directory. Go ahead and use the `cp` command to upload version.py to the /lib directory and then verify it using `ls`.
+
+```
+
+```
