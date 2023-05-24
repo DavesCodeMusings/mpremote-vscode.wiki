@@ -212,6 +212,6 @@ Keep in mind the new directory will be created under the current directory and y
 Don't forget to use `chdir` before uploading.
 
 ## A sample workflow
-You've just opened the mailbox to find a shiny new ESP32 and you're anxious to start writing some code. Plug your device in to a USB port and open up VS Code. The following scenario will show you how to create a small REST API on an ESP32 using VS Code extensions and the techniques you learned above.
+You've just opened the mailbox to find a shiny new ESP32 and you're anxious to start writing some code. Plug your device into a USB port and open up VS Code. The following scenario will show you how to create a small REST API on an ESP32 using VS Code extensions and the techniques you learned above.
 
 ### More to come...
