@@ -130,7 +130,7 @@ Listening on 0.0.0.0:80
 
 Keep in mind your IP address will be unique to your network.
 
-### Accessing the API
+#### Accessing the API in a browser
 Open a web browser and navigate to the IP address followed by /api. For example: _http://192.168.0.42/api_
 
 >Be sure to use http and not https. Some web browsers may try to use https.
@@ -141,7 +141,7 @@ You should see the Hello message displayed in your browser in plain text.
 Hello API!
 ```
 
-Looking at the VS Code terminal window, you'll see debug output something like what's shown below.
+Looking at the VS Code terminal window, you'll see debug output giving information about the request. It'll look something like what's shown below.
 
 ```
 Connection from client: 192.168.0.43
@@ -149,17 +149,13 @@ Request: {'path': '/api', 'headers': {'User-Agent': 'Mozilla/5.0 (Windows NT 10.
 Connection closed for 192.168.0.43
 ```
 
+When you're satisfied everything is working, press CTRL+C to cancel the running server. Then press CTRL+X to exit the REPL.
 
-In the VS Code terminal window...
-Press CTRL+C to cancel the running server
-Press CTRL+X to exit the REPL
+## Serving static HTML content
+In this final iteration of the project, we'll create a static HTML file to deliver a similar Hello message. Similar to Flask, the Thimble library will look for static content in the /static directory.
 
-Create some static HTML content
-Thimble will serve files out of /static
-Use mkdir to create /static on the ESP
-Use chdir to enter /static
-Create a hello.html file in VS Code and save it locally
-Upload to /static
+### Creating the HTML file
+Open a new file in VS Code and select HTML as the type. Paste the content from below into VS Code.
 
 ```
 <!DOCTYPE html>
@@ -175,22 +171,46 @@ Upload to /static
 </html>
 ```
 
-Start a REPL prompt (CTRL + SHIFT + P, repl)
-Restart the microcontroller board using the RESET button
-Watch the VS Code terminal window
+Save the file locally by first creating a new directory called static and then naming the file hello.html
 
-Open a web browser
-Navigate to http://IP.AD.DR.ESS/hello.html
+### Testing
+Prepare for testing by first creating the /static directory on the ESP32 with `mkdir`, then change directory and upload hello.html. Verify with `ls`.
 
-Review the directory layout on your development host. It should look something like this:
+Open a REPL prompt in VS Code and reset the ESP32 just like the previous step.
+
+Use the URL in the browser that references the hello.html file. For example: _http://192.168.0.42/hello.txt_
+
+You should see the Hello message in your browser. You can use the browser feature to view source to verify it is indeed the same HTML content as on the ESP32.
+
+```
+Hello HTML!
+```
+
+## Managing with Source Control
+One of the advantages to using VS Code to develop your MicroPython code is its ability to easily interact with git repositories. In this final step, well look briefly at initializing a repository for the code created so far.
+
+First, open the parent folder holding the code on your development host. It should look something like this:
 
 ESP32/
   boot.py
   config.py
-  lib/
-    thimble.py
   main.py
   static/
     hello.html
 
-The filesystem on the microcontroller should match.
+The filesystem on the ESP32 should match. If the microcontroller should need replacing, it's just a matter of uploading the "golden copies" from the development host. You can further safeguard your code and share it by using a GitHub or GitLab account.
+
+To take advantage of git, you'll need to initialize a repository in the folder where your project files are stored. To do this, access the command palette and begin typing _git init_ to find the command. Select the directory name from the selection list.
+
+Notice how the Source Control icon indicates there are changes ready to be staged and committed.
+
+## Next Steps
+Now that you've been through a sample project, you're ready to continue developing with VS Code and the MPRemote extension. If you find a bug or think of a useful feature for the extension, please visit the [project's GitHub page](https://github.com/DavesCodeMusings/mpremote-vscode) and add an issue. Please keep in mind I am developing this extension in my limited spare time, so I'll be concentrating mostly on bug fixes rather than feature requests.
+
+## Thanks!
+None of this would be possible without the excellent work by the MicroPython team, Python developers, NodeJS (the language of the VS code extension), VS Code developers, and scores of other people making the world a better place by sharing their knowledge and code.
+
+
+
+
+
