@@ -1,29 +1,35 @@
 ** Work in Progress. Use at your own risk. **
 
 # Using VS Code and the MPRemote extension to create an API
-This example walks through the steps to create a simple REST API on the ESP32. It concentrates less on how the MPRemote extension works and more on how you would use it along with the VS Code editor to create a project on your microcontroller.
+This example uses an iterative process of development and testing to create a simple REST API on the ESP32. It concentrates less on how the MPRemote extension works and more on how you would use it along with the VS Code editor to create projects on your microcontroller.
 
 The idea of working this way is to keep the "golden copy" of the code and data files on the development host. Edits are done on the development host using VS Code and uploaded to the microcontroller using the MPRemote extension. Any required modules are pulled down using mip.
 
 Advantages to this approach include:
 * The microcontroller can be flashed at anytime without fear of losing files. The "golden copy" is always on the development host.
-* The directory on the development host can be a git repository. VS Code integrates well with git, making it easy to share your MicroPython code.
+* The directory on the development host can be initialized as a git repository. VS Code integrates well with git, making it easy to share your MicroPython code.
 
 Similar to the MPRemote tutorial, this one uses an ESP32 as the target device.
 
 ## Preparing the ESP32
 We'll start from a fresh install of MicroPython, so grab an ESP32 you don't mind overwriting and flash it with the latest version of MicroPython.
 
-I have another VS Code extension called [ESPTool](https://marketplace.visualstudio.com/items?itemName=DavesCodeMusings.esptool) that lets you do this from inside VS Code or you can use the traditional command-line method. If you choose to install and use the extension, here's how you do it:
+### Flashing firmware
+I have another VS Code extension called [ESPTool](https://marketplace.visualstudio.com/items?itemName=DavesCodeMusings.esptool) that provides a wrapper around esptool, letting you flash ESP from inside VS Code. But, you can always use the traditional command-line method if that's what you're used to. If you choose to install and use the ESPTool VS Code extension, here's how you use it to flash:
 
 1. Press CTRL + SHIFT + P and start typing _write_flash_ to access
 2. Navigate the file selection dialog to find the MiscroPython download
 3. Choose Overwrite when prompted and watch the progress in the terminal window
 
-## Connecting to WiFi
-Use the MPRemote extension to list files on the ESP32. There is only boot.py on a new install and we already know from the previous tutorial that everything in it is commented out. So, lets create a new one that gets the device connected to WiFi.
+### Testing
+Restart the microcontroller and use MPRemote's `devs` command to verify it's attached and working. Use the `ls` and `cat` commands to inspect the boot.py that comes preinstalled.
 
-### Creating a new boot.py
+So far, so good.
+
+## Connecting to WiFi
+In this iteration, we'll create a new boot.py that gets the device connected to WiFi.
+
+### Creating boot.py in VS Code
 Open a new file in VS Code and select Python as the language. Copy and paste the code below.
 
 ```
@@ -50,19 +56,17 @@ Save the file locally as boot.py.
 Notice the line in boot.py that reads `from config import WIFI_NAME, WIFI_PASS, WIFI_TIMEOUT`. For the Wifi connection to work, you'll need to supply your access point credentials in a file called config.py. Here's a sample:
 
 ```
-WIFI_NAME = 'MySSID'
-WIFI_PASS = 'P@ssword'
+WIFI_NAME = 'MyAccessPointSSID'
+WIFI_PASS = 'Sup3rSecr3tP@ssword'
 WIFI_TIMEOUT = 30
 ```
 
 Save this file locally as config.py.
 
-## Testing
+### Testing
 Prepare for testing by uploading both boot.py and config.py to the root of the flash filesystem on your ESP32 using the MPRemote extension's `cp` command.
 
-Start a REPL prompt (CTRL + SHIFT + P, _repl_)
-
-Restart the ESP32 board by pressing the RESET button and watch the VS Code terminal window as it boots.
+Start a REPL prompt (CTRL + SHIFT + P, _repl_) and then restart the ESP32 board by pressing the RESET button. Watch the VS Code terminal window as it boots.
 
 If all goes well, it will connect to WiFi and show the IP address. Exit the REPL prompt (CTRL-X) before moving on to the next step.
 
@@ -78,8 +82,9 @@ ls :/lib
 ```
 
 ## Creating the API
-Thimble takes many cues from Python's Flask when it comes to creating apps and routes. The example below creates a route for /api that will respond with Hello API! in plain text.
+Thimble takes many cues from Python's Flask when it comes to creating apps and routes. In this iteration, well start with a simple route for /api that returns 'Hello API!' in response to a GET request.
 
+### Defining a route
 Open a new file in VS Code and paste the contents from below.
 
 ```
@@ -96,14 +101,15 @@ app.run(debug=True)
 
 Save the file locally as main.py
 
-## Testing
+### Testing
+Prepare for testing by uploading main.py to the root of ESP32's filesystem.
 
-### Viewing Debug Output in VS Code
+#### Viewing Debug Output in VS Code
 1. Start a REPL prompt (CTRL + SHIFT + P, _repl_)
 2. Reset the ESP32 board
 3. Watch the VS Code terminal window
 
-You should see the ESP's IP address followed by a Listening message
+You should see the ESP's IP address followed by a 'Listening' message showing that boot.py and main.py have executed successfully.
 
 ```
 PS D:\Users\Dave\src\mpremote-vscode> py.exe -m mpremote connect COM7 repl
@@ -129,7 +135,20 @@ Open a web browser and navigate to the IP address followed by /api. For example:
 
 >Be sure to use http and not https. Some web browsers may try to use https.
 
-You should see Hello World displayed in your browser in plain text
+You should see the Hello message displayed in your browser in plain text.
+
+```
+Hello API!
+```
+
+Looking at the VS Code terminal window, you'll see debug output something like what's shown below.
+
+```
+Connection from client: 192.168.0.43
+Request: {'path': '/api', 'headers': {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/113.0', 'Upgrade-Insecure-Requests': '1', 'Accept-Language': 'en-US,en;q=0.5', 'DNT': '1', 'Accept-Encoding': 'gzip, deflate', 'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8', 'Host': '192.168.0.48', 'Connection': 'keep-alive'}, 'method': 'GET', 'http_version': 'HTTP/1.1', 'body': ''}
+Connection closed for 192.168.0.43
+```
+
 
 In the VS Code terminal window...
 Press CTRL+C to cancel the running server
