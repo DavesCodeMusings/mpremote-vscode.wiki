@@ -1,5 +1,3 @@
-** Work in Progress. Use at your own risk. **
-
 # Using VS Code and the MPRemote extension to create an API
 This example uses an iterative process of development and testing to create a simple REST API on the ESP32. It concentrates less on how the MPRemote extension works and more on how you would use it along with the VS Code editor to create projects on your microcontroller.
 
@@ -205,7 +203,7 @@ To take advantage of git, you'll need to initialize a repository in the folder w
 Notice how the Source Control icon indicates there are changes ready to be staged and committed.
 
 ## Next Steps
-Now that you've been through a sample project, you're ready to continue developing with VS Code and the MPRemote extension. If you find a bug or think of a useful feature for the extension, please visit the [project's GitHub page](https://github.com/DavesCodeMusings/mpremote-vscode) and add an issue. Please keep in mind I am developing this extension in my limited spare time, so I'll be concentrating mostly on bug fixes rather than feature requests.
+Now that you've been through a sample project, you're ready to continue developing with VS Code and the MPRemote extension. If you find a bug or think of a useful feature for the extension, you can visit the [project's GitHub page](https://github.com/DavesCodeMusings/mpremote-vscode) and add an issue. Please keep in mind I am developing this extension as a team of one in my limited spare time. I'll be concentrating mostly on bug fixes rather than feature requests and may be slow at responding.
 
 ## Thanks!
 This tutorial and the MPRemote VS Code extension are built on the shoulders of giants. None of this would be possible without the excellent work by the MicroPython team, Python developers, the NodeJS project (language used by the VS code extension), Visual Studio Code developers, and scores of other people making the world a better place by sharing their knowledge and code.
