@@ -98,11 +98,15 @@ Save the file locally as main.py
 
 ## Testing
 
-Start a REPL prompt (CTRL + SHIFT + P, repl)
-Reset the board
-Watch the VS Code terminal window
+1. Start a REPL prompt (CTRL + SHIFT + P, _repl_)
+2. Reset the ESP32 board
+3. Watch the VS Code terminal window
 
 You should see the ESP's IP address followed by a Listening message
+
+```
+
+```
 
 Open a web browser
 Navigate to http://IP.AD.DR.ESS/api
