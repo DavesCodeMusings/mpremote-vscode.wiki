@@ -208,7 +208,7 @@ Notice how the Source Control icon indicates there are changes ready to be stage
 Now that you've been through a sample project, you're ready to continue developing with VS Code and the MPRemote extension. If you find a bug or think of a useful feature for the extension, please visit the [project's GitHub page](https://github.com/DavesCodeMusings/mpremote-vscode) and add an issue. Please keep in mind I am developing this extension in my limited spare time, so I'll be concentrating mostly on bug fixes rather than feature requests.
 
 ## Thanks!
-None of this would be possible without the excellent work by the MicroPython team, Python developers, NodeJS (the language of the VS code extension), VS Code developers, and scores of other people making the world a better place by sharing their knowledge and code.
+This tutorial and the MPRemote VS Code extension are built on the shoulders of giants. None of this would be possible without the excellent work by the MicroPython team, Python developers, the NodeJS project (language used by the VS code extension), Visual Studio Code developers, and scores of other people making the world a better place by sharing their knowledge and code.
 
 
 
