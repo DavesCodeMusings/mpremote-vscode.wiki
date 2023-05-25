@@ -98,6 +98,7 @@ Save the file locally as main.py
 
 ## Testing
 
+### Viewing Debug Output in VS Code
 1. Start a REPL prompt (CTRL + SHIFT + P, _repl_)
 2. Reset the ESP32 board
 3. Watch the VS Code terminal window
@@ -105,12 +106,28 @@ Save the file locally as main.py
 You should see the ESP's IP address followed by a Listening message
 
 ```
-
+PS D:\Users\Dave\src\mpremote-vscode> py.exe -m mpremote connect COM7 repl
+Connected to MicroPython at COM7
+Use Ctrl-] or Ctrl-x to exit this shell
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0xf34
+load:0x403c9700,len:0xc44
+load:0x403cc700,len:0x2c78
+entry 0x403c98f4
+192.168.0.42
+Listening on 0.0.0.0:80
 ```
 
-Open a web browser
-Navigate to http://IP.AD.DR.ESS/api
-(Must be http, not https)
+Keep in mind your IP address will be unique to your network.
+
+### Accessing the API
+Open a web browser and navigate to the IP address followed by /api. For example: _http://192.168.0.42/api_
+
+>Be sure to use http and not https. Some web browsers may try to use https.
 
 You should see Hello World displayed in your browser in plain text
 
