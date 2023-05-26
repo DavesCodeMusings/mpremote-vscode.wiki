@@ -184,23 +184,28 @@ You should see the Hello message in your browser. You can use the browser featur
 Hello HTML!
 ```
 
-## Managing with Source Control
-One of the advantages to using VS Code to develop your MicroPython code is its ability to easily interact with git repositories. In this final step, well look briefly at initializing a repository for the code created so far.
+## Updating the flash filesystem
+First, open the parent folder holding the file using VS Code on your development host (File > Open Folder). It should look something like this in the VS Code Explorer pane:
 
-First, open the parent folder holding the code on your development host. It should look something like this:
-
+```
 ESP32/
+  static/
+    hello.html
   boot.py
   config.py
   main.py
-  static/
-    hello.html
+```
 
-The filesystem on the ESP32 should match. If the microcontroller should need replacing, it's just a matter of uploading the "golden copies" from the development host. You can further safeguard your code and share it by using a GitHub or GitLab account.
+The flash filesystem on the ESP32 should match what you see above. If the microcontroller should need replacing, it's just a matter of uploading the "golden copies" from the development host.
+
+There is a command palette entry entitled _MPRemote: Upload project files to remote filesystem (sync)_ that will upload all files and directories in the project folder that is currently open inside VS Code. Be careful though, syncing will overwrite without prompting. But, when the files on the development host are the "golden copy" this is exactly the behavior you want.
+
+## Managing with Source Control
+One of the advantages to using VS Code to develop your MicroPython code is its ability to easily interact with git repositories. In this final step, we'll look briefly at initializing a git repository for the code created so far. You can further safeguard your code and share it by pushing a copy to a GitHub or GitLab account.
 
 To take advantage of git, you'll need to initialize a repository in the folder where your project files are stored. To do this, access the command palette and begin typing _git init_ to find the command. Select the directory name from the selection list.
 
-Notice how the Source Control icon indicates there are changes ready to be staged and committed.
+Notice how the Source Control icon indicates there are changes ready to be staged and committed. Once you stage and commit the initial copies of files, you'll have the ability to review any changes made and roll back if needed.
 
 ## Next Steps
 Now that you've been through a sample project, you're ready to continue developing with VS Code and the MPRemote extension. If you find a bug or think of a useful feature for the extension, you can visit the [project's GitHub page](https://github.com/DavesCodeMusings/mpremote-vscode) and add an issue. Please keep in mind I am developing this extension as a team of one in my limited spare time. I'll be concentrating mostly on bug fixes rather than feature requests and may be slow at responding.
