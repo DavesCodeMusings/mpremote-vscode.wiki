@@ -209,7 +209,7 @@ To take advantage of git, you'll need to initialize a repository in the folder w
 
 Notice how the Source Control icon indicates there are changes ready to be staged and committed. Once you stage and commit the initial copies of files, you'll have the ability to review any changes made and roll back if needed.
 
->The `sync` command mentioned above will skip the .git directory, so you won't end up with it on your microcontroller's filesystem.
+>The `sync` command mentioned above will automatically skip the .git directory, so you won't end up with .git on your microcontroller's filesystem.
 
 ## Next Steps
 Now that you've been through a sample project, you're ready to continue developing with VS Code and the MPRemote extension. If you find a bug or think of a useful feature for the extension, you can visit the [project's GitHub page](https://github.com/DavesCodeMusings/mpremote-vscode) and add an issue. Please keep in mind I am developing this extension as a team of one in my limited spare time. I'll be concentrating mostly on bug fixes rather than feature requests and may be slow at responding.
