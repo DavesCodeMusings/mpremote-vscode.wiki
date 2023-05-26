@@ -7,7 +7,7 @@ Advantages to this approach include:
 * The microcontroller can be flashed at anytime without fear of losing files. The "golden copy" is always on the development host.
 * The directory on the development host can be initialized as a git repository. VS Code integrates well with git, making it easy to share your MicroPython code.
 
-Similar to the MPRemote tutorial, this one uses an ESP32 as the target device.
+_Similar to the MPRemote tutorial, this one uses an ESP32 and MicroPython 1.20.
 
 ## Preparing the ESP32
 We'll start from a fresh install of MicroPython, so grab an ESP32 you don't mind overwriting and flash it with the latest version of MicroPython.
