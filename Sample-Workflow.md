@@ -185,7 +185,9 @@ Hello HTML!
 ```
 
 ## Updating the flash filesystem
-First, open the parent folder holding the file using VS Code on your development host (File > Open Folder). It should look something like this in the VS Code Explorer pane:
+Rather than uploading files one at a time as we've done so far, there is a `sync` option that will let you upload everything from the development host at once.
+
+First, open the parent folder holding your project files using VS Code on the development host (File > Open Folder). It should look something like this in the VS Code Explorer pane:
 
 ```
 ESP32/
@@ -196,9 +198,9 @@ ESP32/
   main.py
 ```
 
-The flash filesystem on the ESP32 should match what you see above. If the microcontroller should need replacing, it's just a matter of uploading the "golden copies" from the development host.
+Next, find the command palette entry entitled _MPRemote: Upload project files to remote filesystem (sync)_
 
-There is a command palette entry entitled _MPRemote: Upload project files to remote filesystem (sync)_ that will upload all files and directories in the project folder that is currently open inside VS Code. Be careful though, syncing will overwrite without prompting. But, when the files on the development host are the "golden copy" this is exactly the behavior you want.
+Selecting this extension command will let you upload all the files and directories in the currently open project folder shown in VS Code. However, it will not delete files from flash that are not present on the development host. (Think of it as a recursive copy rather than rsync.)
 
 ## Managing with Source Control
 One of the advantages to using VS Code to develop your MicroPython code is its ability to easily interact with git repositories. In this final step, we'll look briefly at initializing a git repository for the code created so far. You can further safeguard your code and share it by pushing a copy to a GitHub or GitLab account.
