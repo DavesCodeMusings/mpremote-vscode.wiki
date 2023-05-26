@@ -8,7 +8,7 @@ To follow along with the tutorial, you'll need the following:
 * The [mpremote VS Code extension](https://marketplace.visualstudio.com/publishers/DavesCodeMusings)
 * A microcontroller flashed with [MicroPython](https://micropython.org/)
 
-This tutorial was written using an ESP32 microcontroller and MicroPython 1.20
+_This tutorial was written using an ESP32 microcontroller and MicroPython 1.20_
 
 ## Scanning for devices
 All of the MPRemote extension's functionality can be accessed from the VS Code command palette. Just press CTRL + SHIFT + P to access the command palette prompt. You can start typing _MPRemote_ to see all the functions available to you, or you can type a specific shortcut.
