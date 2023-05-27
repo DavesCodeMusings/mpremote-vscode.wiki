@@ -59,7 +59,7 @@ Open a new file in VS Code (File > New) and select Python from the available lan
 from machine import Pin
 from neopixel import NeoPixel
 
-GPIO = 48  # Check ESP32 board silkscreen for GPIO number.
+GPIO = 8  # Check ESP32 board silkscreen for the NeoPixel's GPIO number.
 
 rgb = NeoPixel(Pin(GPIO), 1)
 rgb[0] = (0, 0, 8)  # Red, Green, Blue intensities ranging from 0..255
