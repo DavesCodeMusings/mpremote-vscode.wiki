@@ -71,7 +71,7 @@ This short bit of MicroPython will light up the ESP32's built-in NeoPixel with a
 ### Saving locally
 Before going further, you'll need to save the program locally on the development host. You can choose any directory you want, but you'll need to name the file _main.py_.
 
->MicroPython will always execute main.py right after boot.py when starting up, so this ensures the program will run whenever the ESP32 is reset.
+>MicroPython will always execute main.py right after boot.py when starting up, so using this name ensures the program will run whenever the ESP32 is reset.
 
 ### Testing
 Before uploading main.py to the ESP32, you can test it using the copy that's saved locally.
