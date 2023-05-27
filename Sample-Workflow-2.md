@@ -33,7 +33,7 @@ In this iteration, we'll create a new boot.py that gets the device connected to 
 ### Creating boot.py in VS Code
 The first step is to create boot.py in the project folder. To do that, hover your mouse over API PROJECT in the VS Code Explorer pane and click on the New File icon. Give it a name of _boot.py_
 
-Visual Studio Code will open the file in an editor. It should figure out from the extension that it's a Python language file and display the Python logo next to the file name.
+Visual Studio Code will open the new, empty file in an editor. It can determine from the extension that it's a Python language file and will display the Python logo next to the file name.
 
 Copy the code below and paste it into the editor window.
 
