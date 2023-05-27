@@ -53,9 +53,36 @@ C:\Users\Dave\Desktop\ESP Labs\neopixel> py.exe -m mpremote connect COM7 fs cat 
 Now that the ESP32 has been flashed and you've had a quick refresher on accessing MPRemote commands, the next step is to start coding. 
 
 ## Creating main.py
+Open a new file in VS Code (File > New) and select Python from the available language selections. Then paste the following code into the window.
 
-## Creating a project directory
-In this example, we're going to create a MicroPython program to light up the onboard NeoPixel LED. It's a simple program and only consists of one file, main.py. But, main.py is not created directly on the ESP32. It's created on the development host and then copied to the ESP32, so we'll need a place to store it.
+```
+from machine import Pin
+from neopixel import NeoPixel
 
-In this example, I've created a folder on my Windows Desktop called _ESP Labs_. Inside ESP Labs, I have a subdirectory called _neopixel_. This is where I'll store the local copy of _main.py_
+GPIO = 48  # Check ESP32 board silkscreen for GPIO number.
+
+rgb = NeoPixel(Pin(GPIO), 1)
+rgb[0] = (0, 0, 8)  # Red, Green, Blue intensities ranging from 0..255
+rgb.write()
+```
+
+This short bit of MicroPython will light up the ESP32's built-in NeoPixel with a dim blue color.
+
+### Saving locally
+Before going further, you'll need to save the program locally on the development host. You can choose any directory you want, but you'll need to name the file _main.py_.
+
+>MicroPython will always execute main.py right after boot.py when starting up, so this ensures the program will run whenever the ESP32 is reset.
+
+### Testing
+Before uploading main.py to the ESP32, you can test it using the copy that's saved locally.
+
+1. In VS Code, press CTRL + SHIFT + P to access the command palette.
+2. Type _run_ to find the command _MPRemote: Run file shown in the active editor (run)_.
+3. Select the command and watch the terminal window for any errors.
+
+If all goes well, you'll see the NeoPixel light up blue. Otherwise, you'll need to debug.
+
+### Uploading
+If you're satisfied with the way your program runs, you can copy it to the ESP32's flash filesystem.
+
 
