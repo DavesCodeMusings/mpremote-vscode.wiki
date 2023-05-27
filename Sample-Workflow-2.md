@@ -60,6 +60,7 @@ from config import WIFI_NAME, WIFI_PASS, WIFI_TIMEOUT
 
 wlan = WLAN(STA_IF)
 wlan.active(True)
+print('Connecting to WiFi...')
 wlan.connect(WIFI_NAME, WIFI_PASS)
 start_time = ticks_ms()
 while not wlan.isconnected():
