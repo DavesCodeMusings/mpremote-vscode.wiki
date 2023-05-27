@@ -21,14 +21,14 @@ Restart the microcontroller and use MPRemote's `devs` command to verify it's att
 So far, so good.
 
 ## Creating a project directory
-Because there will be multiple files used with this project, we'll organize them in a parent directory called API Project.
+Because there will be multiple files used with this project, we'll organize them in a parent directory called _API Project_.
 
 1. Create a directory somewhere on your development system and call it _API Project_
 2. Open this directory in VS Code (File > Open Folder...)
 3. Notice how API Project is shown in the Explorer pane on the left side of VS Code
 
 ## Connecting to WiFi
-In this iteration, we'll create a new boot.py that gets the device connected to WiFi.
+In this first iteration of the project, we'll create a new boot.py that gets the ESP32 connected to WiFi.
 
 ### Creating boot.py in VS Code
 The first step is to create boot.py in the project folder. To do that, hover your mouse over API PROJECT in the VS Code Explorer pane and click on the New File icon. Give it a name of _boot.py_
