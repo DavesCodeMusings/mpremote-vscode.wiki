@@ -35,7 +35,7 @@ C:\Users\Dave\Desktop\API Project> py.exe -m mpremote connect COM7 fs cat /boot.
 So far, so good.
 
 ## Creating a project directory
-Because there will be multiple files used with this project, we'll organize them in a parent directory called _API Project_.
+Because there will be multiple files used with this project and the development host will hold the "golden copy" of those files, we'll organize them in a parent directory called _API Project_.
 
 1. Create a directory somewhere on your development system and call it _API Project_
 2. Open this directory in VS Code (File > Open Folder...)
