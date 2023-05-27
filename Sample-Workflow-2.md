@@ -41,6 +41,8 @@ Because there will be multiple files used with this project and the development 
 2. Open this directory in VS Code (File > Open Folder...)
 3. Notice how API Project is shown in the Explorer pane on the left side of VS Code
 
+We're ready to start coding.
+
 ## Connecting to WiFi
 In this first iteration of the project, we'll create a new boot.py that gets the ESP32 connected to WiFi.
 
