@@ -1,0 +1,52 @@
+# Managing a One-File Project with VS Code and MPRemote
+This example consists of a single file (main.py) that is created and tested using Visual Studio Code and the MPRemote extension. The purpose is to a simple example of managing a project. To follow along, you will need the following:
+
+* A microcontroller flashed with the latest [MicroPython](https://micropython.org/download/) version
+* A development host with Visual Studio Code and the [MPRemote extension](https://marketplace.visualstudio.com/items?itemName=DavesCodeMusings.mpremote) installed
+
+_The example was written using an ESP32-C3-DevKitC-02 and MicroPython 1.20_
+
+## Preparing the ESP32
+We'll start from a fresh install of MicroPython, so grab an ESP32 you don't mind overwriting and flash it with the latest version of MicroPython.
+
+### Flashing firmware
+I have another VS Code extension called [ESPTool](https://marketplace.visualstudio.com/items?itemName=DavesCodeMusings.esptool) that provides a wrapper around esptool, letting you flash ESP from inside VS Code. But, you can always use the traditional command-line method if that's what you're used to. If you choose to install and use the ESPTool VS Code extension, here's how you use it to flash:
+
+1. Press CTRL + SHIFT + P and start typing _write_flash_ to access
+2. Navigate the file selection dialog to find the MiscroPython download
+3. Choose Overwrite when prompted and watch the progress in the terminal window
+
+_If you get an error that says,_ Wrong boot mode detected, _you may need to press and hold the BOOT button on the microcontroller as you begin flashing._
+
+### Testing
+Restart the microcontroller and use MPRemote's `devs` command to verify it's attached and working. Then use the `ls` and `cat` commands to inspect the boot.py that comes preinstalled.
+
+Press CTRL + SHIFT + P to access the command palette. Start typing _devs_ to find the list files command.
+
+```
+>MPRemote: Scan for attached devices
+```
+
+You should see a line of information about the ESP32 in the terminal window.
+
+```
+PS C:\Users\Dave\Desktop\ESP Labs\neopixel> py.exe -m mpremote devs
+COM7 ABCD1234DEF056789ABCD1234DEF0567 10c4:ea60 Silicon Labs None
+```
+
+Use the command _ls_ to show the files on the ESP32's flash filesystem and _cat_ to display the contents of boot.py.
+
+```
+PS C:\Users\Dave\Desktop\ESP Labs\neopixel> py.exe -m mpremote connect COM7 fs ls /
+ls :/
+         431 boot.py
+PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs cat /boot.py
+# This file is executed on every boot (including wake-boot from deepsleep)
+#import esp
+#esp.osdebug(None)
+#import webrepl
+#webrepl.start()
+```
+
+So far, so good.
+
