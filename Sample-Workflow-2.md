@@ -20,11 +20,22 @@ Restart the microcontroller and use MPRemote's `devs` command to verify it's att
 
 So far, so good.
 
+## Creating a project directory
+Because there will be multiple files used with this project, we'll organize them in a parent directory called API Project.
+
+1. Create a directory somewhere on your development system and call it _API Project_
+2. Open this directory in VS Code (File > Open Folder...)
+3. Notice how API Project is shown in the Explorer pane on the left side of VS Code
+
 ## Connecting to WiFi
 In this iteration, we'll create a new boot.py that gets the device connected to WiFi.
 
 ### Creating boot.py in VS Code
-Open a new file in VS Code and select Python as the language. Copy and paste the code below.
+The first step is to create boot.py in the project folder. To do that, hover your mouse over API PROJECT in the VS Code Explorer pane and click on the New File icon. Give it a name of _boot.py_
+
+Visual Studio Code will open the file in an editor. It should figure out from the extension that it's a Python language file and display the Python logo next to the file name.
+
+Copy the code below and paste it into the editor window.
 
 ```
 from network import WLAN, AUTH_WPA2_PSK, AP_IF, STA_IF
@@ -44,7 +55,7 @@ else:
     print('Timed out.')
 ```
 
-Save the file locally as boot.py.
+Save the file locally (Either File > Save, or CTRL + S)
 
 ### Storing WiFi credentials in config.py
 Notice the line in boot.py that reads `from config import WIFI_NAME, WIFI_PASS, WIFI_TIMEOUT`. For the Wifi connection to work, you'll need to supply your access point credentials in a file called config.py. Here's a sample:
@@ -55,7 +66,7 @@ WIFI_PASS = 'Sup3rSecr3tP@ssword'
 WIFI_TIMEOUT = 30
 ```
 
-Save this file locally as config.py.
+Open another file using the same method you did to create boot.py, but call this one config.py. Copy the contents from above and paste it into the resulting editor window.
 
 ### Testing
 Prepare for testing by uploading both boot.py and config.py to the root of the flash filesystem on your ESP32 using the MPRemote extension's `cp` command.
