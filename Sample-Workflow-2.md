@@ -85,9 +85,18 @@ WIFI_TIMEOUT = 30
 
 Open another file using the same method you did to create boot.py, but call this one config.py. Copy the contents from above and paste it into the resulting editor window. Adjust the credentials for your network and save the file.
 
-### Testing
-Prepare for testing by uploading both boot.py and config.py to the root of the flash filesystem on your ESP32 using the MPRemote extension's `cp` command.
+### Uploading files
+To prepare for testing by you'll need to upload both boot.py and config.py to the root of the flash filesystem on your ESP32. Because there's more than one file, it's more convenient to use the MPRemote extension's `sync` command rather than the `cp` command we used in first workflow example.
 
+Press CTRL + SHIFT + P and start typing _sync_. You should see the command shown below.
+
+```
+>MPRemote: Upload project files to remote filesystem (sync)
+```
+
+Select the command. After confirming the overwrite, all the files in your development host's project directory will be recursively copied to the flash filesystem of the ESP32 microcontroller and the directory layout will be preserved. So far it's only two files, but as we continue to add to the project, the advantages of _sync_ over _cp_ quickly become apparent.
+
+### Testing
 Start a REPL prompt (CTRL + SHIFT + P, _repl_) and then restart the ESP32 board by pressing the RESET button. Watch the VS Code terminal window as it boots.
 
 If all goes well, it will connect to WiFi and show the IP address. Exit the REPL prompt (CTRL-X) before moving on to the next step.
