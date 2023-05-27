@@ -1,7 +1,7 @@
 **This tutorial is a work in progress**
 
 # Managing a Multi-File Project with VS Code and MPRemote
-This example shows how to use the extension to manage a project with more than just a single main.py. An iterative process of development and testing is used to create a simple REST API on the ESP32. The resulting project files are stored on the development host and then put into a git repository for change control.
+This example shows how to use the extension to manage a project with more than just a single main.py. An iterative process of development and testing is used to create a simple REST API on the ESP32. The resulting project files are stored on the development host and then converted to a git repository for change control.
 
 _Similar to the MPRemote tutorial, this one uses an ESP32 and MicroPython 1.20._
 
