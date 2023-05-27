@@ -11,12 +11,26 @@ We'll start from a fresh install of MicroPython, so grab an ESP32 you don't mind
 ### Flashing firmware
 I have another VS Code extension called [ESPTool](https://marketplace.visualstudio.com/items?itemName=DavesCodeMusings.esptool) that provides a wrapper around esptool, letting you flash ESP from inside VS Code. But, you can always use the traditional command-line method if that's what you're used to. If you choose to install and use the ESPTool VS Code extension, here's how you use it to flash:
 
-1. Press CTRL + SHIFT + P and start typing _write_flash_ to access
-2. Navigate the file selection dialog to find the MiscroPython download
-3. Choose Overwrite when prompted and watch the progress in the terminal window
+1. Press CTRL + SHIFT + P and start typing _write_flash_ to access the command ESPTool: Write firmware file (write_flash).
+2. Navigate the file selection dialog to find the MiscroPython BIN file you downloaded for your device.
+3. Choose Overwrite when prompted and watch the progress in the terminal window.
 
 ### Testing
-Restart the microcontroller and use MPRemote's `devs` command to verify it's attached and working. Use the `ls` and `cat` commands to inspect the boot.py that comes preinstalled.
+Restart the microcontroller and use MPRemote's `devs` command to verify it's attached and working. Use the `ls` and `cat` commands to inspect the boot.py that comes preinstalled to further verify flashing was successful.
+
+The VS Code terminal window should look something like this:
+
+```
+PS C:\Users\Dave\Desktop\API Project> py.exe -m mpremote connect COM7 fs ls /
+ls :/
+         431 boot.py
+C:\Users\Dave\Desktop\API Project> py.exe -m mpremote connect COM7 fs cat /boot.py
+# This file is executed on every boot (including wake-boot from deepsleep)
+#import esp
+#esp.osdebug(None)
+#import webrepl
+#webrepl.start()
+```
 
 So far, so good.
 
