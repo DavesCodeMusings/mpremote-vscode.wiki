@@ -1,3 +1,5 @@
+** This tutorial is a work in progress **
+
 # Managing a One-File Project with VS Code and MPRemote
 This example consists of a single file (main.py) that is created and tested using Visual Studio Code and the MPRemote extension. The purpose is to a simple example of managing a project. To follow along, you will need the following:
 
@@ -40,7 +42,7 @@ Use the MPRemote _ls_ command to show the files on the ESP32's flash filesystem 
 PS C:\Users\Dave\Desktop\ESP Labs\neopixel> py.exe -m mpremote connect COM7 fs ls /
 ls :/
          431 boot.py
-PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs cat /boot.py
+C:\Users\Dave\Desktop\ESP Labs\neopixel> py.exe -m mpremote connect COM7 fs cat /boot.py
 # This file is executed on every boot (including wake-boot from deepsleep)
 #import esp
 #esp.osdebug(None)
@@ -48,5 +50,12 @@ PS C:\Users\Dave> py.exe -m mpremote connect COM7 fs cat /boot.py
 #webrepl.start()
 ```
 
-So far, so good.
+After verifying the flash was successful, the next step is to start coding. 
+
+## Creating main.py
+
+## Creating a project directory
+In this example, we're going to create a MicroPython program to light up the onboard NeoPixel LED. It's a simple program and only consists of one file, main.py. But, main.py is not created directly on the ESP32. It's created on the development host and then copied to the ESP32, so we'll need a place to store it.
+
+In this example, I've created a folder on my Windows Desktop called _ESP Labs_. Inside ESP Labs, I have a subdirectory called _neopixel_. This is where I'll store the local copy of _main.py_
 
