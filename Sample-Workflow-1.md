@@ -107,3 +107,12 @@ Type "help()" for more information.
 ```
 
 _Some output has been removed for brevity. The important thing to verify is there are no errors._
+
+## Summarizing the advantages of the workflow
+Here are some important points to note about the development process used in this tutorial.
+
+* Code is created and saved on the development host.
+* Code can be tested without uploading.
+* Once tested, code is *copied* to the microcontroller's flash filesystem.
+
+Following this workflow ensures the "golden copy" of any file is always found on the development host. If a microcontroller is lost, destroyed, or reflashed, no code is lost. Simply recopy the file(s).
