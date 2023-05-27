@@ -1,11 +1,7 @@
-# Using VS Code and the MPRemote extension to create an API
-This example shows how to use the extension to manage a project with multiple files. An iterative process of development and testing is used to create a simple REST API on the ESP32. The resulting project is put into a git repository for change control.
+**This tutorial is a work in progress**
 
-The idea of working this way is to keep the "golden copy" of the code and data files on the development host. Edits are done on the development host using VS Code and uploaded to the microcontroller using the MPRemote extension. Any required modules are pulled down using mip.
-
-Advantages to this approach include:
-* The microcontroller can be flashed at anytime without fear of losing files. The "golden copy" is always on the development host.
-* The directory on the development host can be initialized as a git repository. VS Code integrates well with git, making it easy to share your MicroPython code.
+# Managing a Multi-File Project with VS Code and MPRemote
+This example shows how to use the extension to manage a project with more than just a single main.py. An iterative process of development and testing is used to create a simple REST API on the ESP32. The resulting project is then put into a git repository for change control.
 
 _Similar to the MPRemote tutorial, this one uses an ESP32 and MicroPython 1.20._
 
@@ -210,6 +206,13 @@ To take advantage of git, you'll need to initialize a repository in the folder w
 Notice how the Source Control icon indicates there are changes ready to be staged and committed. Once you stage and commit the initial copies of files, you'll have the ability to review any changes made and roll back if needed.
 
 >The `sync` command mentioned above will automatically skip the .git directory, so you won't end up with .git on your microcontroller's filesystem.
+
+## Sumarizing the workflow
+The idea of working this way is to keep the "golden copy" of the code and data files on the development host. Edits are done on the development host using VS Code and uploaded to the microcontroller using the MPRemote extension. Any required modules are pulled down using mip.
+
+Advantages to this approach include:
+* The microcontroller can be flashed at anytime without fear of losing files. The "golden copy" is always on the development host.
+* The directory on the development host can be initialized as a git repository. VS Code integrates well with git, making it easy to share your MicroPython code.
 
 ## Next Steps
 Now that you've been through a sample project, you're ready to continue developing with VS Code and the MPRemote extension. If you find a bug or think of a useful feature for the extension, you can visit the [project's GitHub page](https://github.com/DavesCodeMusings/mpremote-vscode) and add an issue. Please keep in mind I am developing this extension as a team of one in my limited spare time. I'll be concentrating mostly on bug fixes rather than feature requests and may be slow at responding.
