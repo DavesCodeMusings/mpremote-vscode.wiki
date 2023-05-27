@@ -258,7 +258,15 @@ Keep in mind the new directory will be created under the current directory and y
 
 Now you can use the `cp` command to upload version.py into /temp/test, but don't forget to use `chdir` before you do.
 
-## A sample workflow
-You've just opened the mailbox to find a shiny new ESP32 and you're anxious to start writing some code. Plug your device into a USB port and open up VS Code. The following scenario will show you how to create a small REST API on an ESP32 using VS Code extensions and the techniques you learned above.
+## Sample workflows
+You've just opened the mailbox to find a shiny new ESP32 and you're anxious to start writing some code. Plug your device into a USB port and open up VS Code. These sample workflows will give you a hands-on introduction to using the MPRemote extension to help you manage your project.
+
+### Sample workflow 1
+This simple scenario shows how to manage a single file (main.py) in a project that controls a NeoPixel LED on an ESP32.
 
 https://github.com/DavesCodeMusings/mpremote-vscode/wiki/Sample-Workflow-1
+
+### Sample workflow 2
+This scenario shows how to manage multiple files in a project using a small REST API on an ESP32 as an example. It includes git for source control.
+
+https://github.com/DavesCodeMusings/mpremote-vscode/wiki/Sample-Workflow-2
