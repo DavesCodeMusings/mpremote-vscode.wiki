@@ -83,7 +83,7 @@ WIFI_PASS = 'Sup3rSecr3tP@ssword'
 WIFI_TIMEOUT = 30
 ```
 
-Open another file using the same method you did to create boot.py, but call this one config.py. Copy the contents from above and paste it into the resulting editor window.
+Open another file using the same method you did to create boot.py, but call this one config.py. Copy the contents from above and paste it into the resulting editor window. Adjust the credentials for your network and save the file.
 
 ### Testing
 Prepare for testing by uploading both boot.py and config.py to the root of the flash filesystem on your ESP32 using the MPRemote extension's `cp` command.
