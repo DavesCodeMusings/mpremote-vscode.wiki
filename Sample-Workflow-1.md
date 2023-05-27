@@ -50,7 +50,7 @@ C:\Users\Dave\Desktop\ESP Labs\neopixel> py.exe -m mpremote connect COM7 fs cat 
 #webrepl.start()
 ```
 
-After verifying the flash was successful, the next step is to start coding. 
+Now that the ESP32 has been flashed and you've had a quick refresher on accessing MPRemote commands, the next step is to start coding. 
 
 ## Creating main.py
 
