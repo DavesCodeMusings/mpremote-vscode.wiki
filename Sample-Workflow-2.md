@@ -1,5 +1,5 @@
 # Using VS Code and the MPRemote extension to create an API
-This example uses an iterative process of development and testing to create a simple REST API on the ESP32. It concentrates less on how the MPRemote extension works and more on how you would use it along with the VS Code editor to create projects on your microcontroller.
+This example shows how to use the extension to manage a project with multiple files. An iterative process of development and testing is used to create a simple REST API on the ESP32. The resulting project is put into a git repository for change control.
 
 The idea of working this way is to keep the "golden copy" of the code and data files on the development host. Edits are done on the development host using VS Code and uploaded to the microcontroller using the MPRemote extension. Any required modules are pulled down using mip.
 
