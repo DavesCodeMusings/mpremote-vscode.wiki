@@ -34,7 +34,7 @@ PS C:\Users\Dave\Desktop\ESP Labs\neopixel> py.exe -m mpremote devs
 COM7 ABCD1234DEF056789ABCD1234DEF0567 10c4:ea60 Silicon Labs None
 ```
 
-Use the command _ls_ to show the files on the ESP32's flash filesystem and _cat_ to display the contents of boot.py.
+Use the MPRemote _ls_ command to show the files on the ESP32's flash filesystem and then _cat_ to display the contents of boot.py.
 
 ```
 PS C:\Users\Dave\Desktop\ESP Labs\neopixel> py.exe -m mpremote connect COM7 fs ls /
