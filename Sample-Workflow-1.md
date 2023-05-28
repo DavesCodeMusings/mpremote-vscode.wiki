@@ -67,7 +67,7 @@ rgb[0] = (0, 0, 8)  # Red, Green, Blue intensities ranging from 0..255
 rgb.write()
 ```
 
-This short bit of MicroPython will light up the ESP32's built-in NeoPixel with a dim blue color.
+This short bit of MicroPython will light up the ESP32-C3's built-in NeoPixel with a dim blue color.
 
 ### Saving locally
 Before going further, you'll need to save the program locally on the development host. You can choose any directory you want, but you'll need to name the file _main.py_.
