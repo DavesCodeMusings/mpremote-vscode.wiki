@@ -15,8 +15,9 @@ We'll start from a fresh install of MicroPython, so grab an ESP32 you don't mind
 I have another VS Code extension called [ESPTool](https://marketplace.visualstudio.com/items?itemName=DavesCodeMusings.esptool) that provides a wrapper around esptool, letting you flash ESP from inside VS Code. But, you can always use the traditional command-line method if that's what you're used to. If you choose to install and use the ESPTool VS Code extension, here's how you use it to flash:
 
 1. Press CTRL + SHIFT + P and start typing _write_flash_ to access
-2. Navigate the file selection dialog to find the MiscroPython download
-3. Choose Overwrite when prompted and watch the progress in the terminal window
+2. Navigate the file selection dialog to find the MicroPython download
+3. Choose the address based on the model of ESP you're flashing.
+4. Choose Overwrite when prompted and watch the progress in the terminal window
 
 _If you get an error that says,_ Wrong boot mode detected, _you may need to press and hold the BOOT button on the microcontroller as you begin flashing._
 
