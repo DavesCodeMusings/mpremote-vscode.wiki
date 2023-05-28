@@ -8,8 +8,8 @@ This example consists of a single file (main.py) that is created and tested usin
 
 _The example was written using an ESP32-C3-DevKitC-02 and MicroPython 1.20_
 
-## Preparing the ESP32
-We'll start from a fresh install of MicroPython, so grab an ESP32 you don't mind overwriting and flash it with the latest version of MicroPython.
+## Preparing the ESP32-C3
+We'll start from a fresh install of MicroPython, so grab an ESP32-C3 you don't mind overwriting and flash it with the latest version of MicroPython.
 
 ### Flashing firmware
 I have another VS Code extension called [ESPTool](https://marketplace.visualstudio.com/items?itemName=DavesCodeMusings.esptool) that provides a wrapper around esptool, letting you flash ESP from inside VS Code. But, you can always use the traditional command-line method if that's what you're used to. If you choose to install and use the ESPTool VS Code extension, here's how you use it to flash:
@@ -30,14 +30,14 @@ Press CTRL + SHIFT + P to access the command palette. Start typing _devs_ to fin
 >MPRemote: Scan for attached devices
 ```
 
-You should see a line of information about the ESP32 in the terminal window.
+You should see a line of information about the ESP32-C3 in the terminal window.
 
 ```
 PS C:\Users\Dave\Desktop\ESP Labs\neopixel> py.exe -m mpremote devs
 COM7 ABCD1234DEF056789ABCD1234DEF0567 10c4:ea60 Silicon Labs None
 ```
 
-Use the MPRemote _ls_ command to show the files on the ESP32's flash filesystem and then _cat_ to display the contents of boot.py.
+Use the MPRemote _ls_ command to show the files on the ESP32-C3's flash filesystem and then _cat_ to display the contents of boot.py.
 
 ```
 PS C:\Users\Dave\Desktop\ESP Labs\neopixel> py.exe -m mpremote connect COM7 fs ls /
@@ -51,7 +51,7 @@ C:\Users\Dave\Desktop\ESP Labs\neopixel> py.exe -m mpremote connect COM7 fs cat 
 #webrepl.start()
 ```
 
-Now that the ESP32 has been flashed and you've had a quick refresher on accessing MPRemote commands, the next step is to start coding. 
+Now that the ESP32-C3 has been flashed and you've had a quick refresher on accessing MPRemote commands, the next step is to start coding. 
 
 ## Creating main.py
 Open a new file in VS Code (File > New File...) and select Python from the available language selections. Then paste the following code into the window.
@@ -60,7 +60,7 @@ Open a new file in VS Code (File > New File...) and select Python from the avail
 from machine import Pin
 from neopixel import NeoPixel
 
-GPIO = 8  # Check ESP32 board silkscreen for the NeoPixel's GPIO number.
+GPIO = 8  # Check ESP32-C3 board silkscreen for the NeoPixel's GPIO number.
 
 rgb = NeoPixel(Pin(GPIO), 1)
 rgb[0] = (0, 0, 8)  # Red, Green, Blue intensities ranging from 0..255
@@ -72,10 +72,10 @@ This short bit of MicroPython will light up the ESP32-C3's built-in NeoPixel wit
 ### Saving locally
 Before going further, you'll need to save the program locally on the development host. You can choose any directory you want, but you'll need to name the file _main.py_.
 
->MicroPython will always execute main.py right after boot.py when starting up, so using this name ensures the program will run whenever the ESP32 is reset.
+>MicroPython will always execute main.py right after boot.py when starting up, so using this name ensures the program will run whenever the device is reset.
 
 ### Testing
-Before uploading main.py to the ESP32, you can test it using the copy that's saved locally.
+Before uploading main.py to the ESP32-C3, you can test it using the copy that's saved locally.
 
 1. In VS Code, press CTRL + SHIFT + P to access the command palette.
 2. Type _run_ to find the command _MPRemote: Run file shown in the active editor (run)_.
