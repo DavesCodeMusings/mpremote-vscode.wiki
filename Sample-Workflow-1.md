@@ -54,7 +54,7 @@ C:\Users\Dave\Desktop\ESP Labs\neopixel> py.exe -m mpremote connect COM7 fs cat 
 Now that the ESP32 has been flashed and you've had a quick refresher on accessing MPRemote commands, the next step is to start coding. 
 
 ## Creating main.py
-Open a new file in VS Code (File > New) and select Python from the available language selections. Then paste the following code into the window.
+Open a new file in VS Code (File > New File...) and select Python from the available language selections. Then paste the following code into the window.
 
 ```
 from machine import Pin
