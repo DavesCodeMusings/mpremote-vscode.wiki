@@ -258,7 +258,10 @@ Keep in mind the new directory will be created under the current directory and y
 
 Now you can use the `cp` command to upload version.py into /temp/test, but don't forget to use `chdir` before you do.
 
-## Sample workflows
+## Next Steps
+The tutorial above shows some of the common commands MPRemote offers and how these commands can be accessed in Visual Studio Code using the extension. Now that you know the basics, you may be wondering how the extension can help streamline your day-to-day project work. 
+
+## Sample workflow scenario
 You've just opened the mailbox to find a shiny new ESP32 and you're anxious to start writing some code. Plug your device into a USB port and open up VS Code. These sample workflows will give you a hands-on introduction to using the MPRemote extension to help you manage your project.
 
 ### Sample workflow 1
@@ -267,6 +270,6 @@ This simple scenario shows how to manage a single file (main.py) in a project th
 https://github.com/DavesCodeMusings/mpremote-vscode/wiki/Sample-Workflow-1
 
 ### Sample workflow 2
-This scenario shows how to manage multiple files in a project using a small REST API on an ESP32-S3 as an example. It includes git for source control.
+This scenario shows how to manage multiple files in a project that creates a small REST API on an ESP32-S3 as an example. It includes examples of uploading multiple files at once and using git for source control.
 
 https://github.com/DavesCodeMusings/mpremote-vscode/wiki/Sample-Workflow-2
