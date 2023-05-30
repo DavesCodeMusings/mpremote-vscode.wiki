@@ -252,7 +252,7 @@ The 'mkdir' command can be used to create a new directory. You know how it works
 
 Keep in mind the new directory will be created under the current directory and you can only create one level of new directory at a time. So if you wanted to create /temp/test, you'd do it like this:
 
-* USe `chdir` to get to the / directory
+* Use `chdir` and select _.._ to get back to the / directory
 * Use `mkdir` to create /temp
 * Use `mkdir` again, this time entering /temp/test
 
@@ -262,11 +262,11 @@ Now you can use the `cp` command to upload version.py into /temp/test, but don't
 You've just opened the mailbox to find a shiny new ESP32 and you're anxious to start writing some code. Plug your device into a USB port and open up VS Code. These sample workflows will give you a hands-on introduction to using the MPRemote extension to help you manage your project.
 
 ### Sample workflow 1
-This simple scenario shows how to manage a single file (main.py) in a project that controls a NeoPixel LED on an ESP32.
+This simple scenario shows how to manage a single file (main.py) in a project that controls a NeoPixel LED on an ESP32-C3.
 
 https://github.com/DavesCodeMusings/mpremote-vscode/wiki/Sample-Workflow-1
 
 ### Sample workflow 2
-This scenario shows how to manage multiple files in a project using a small REST API on an ESP32 as an example. It includes git for source control.
+This scenario shows how to manage multiple files in a project using a small REST API on an ESP32-S3 as an example. It includes git for source control.
 
 https://github.com/DavesCodeMusings/mpremote-vscode/wiki/Sample-Workflow-2
