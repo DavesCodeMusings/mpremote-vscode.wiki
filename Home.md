@@ -174,7 +174,7 @@ ls :/
            0 lib/
 ```
 
-But, how do you see what's in the /lib directory. The answer is to use the `chdir` command.
+But, how do you see what's in the /lib directory? The answer is to use the `chdir` command.
 
 ## Changing directory
 You might think it's silly to have a section on changing directories. After all, it's a pretty basic concept. But there are some differences to be aware of.
