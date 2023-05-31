@@ -93,7 +93,11 @@ MPRemote: Upload file to remote filesystem (cp)
 
 Select it from the command palette and main.py will be copied from the development host up to the root of the ESP32-C3's flash.
 
-Now, when you restart the device, main.py will run and your NeoPixel will light up.
+Now, when you restart the device, main.py will run and your NeoPixel will light up. Restart the device using either the RESET button or the following MPRemote command.
+
+```
+MPRemote: Reset device (reset)
+```
 
 ## Finishing with a final test
 You may want to restart the ESP32-C3 and watch the debug output before detaching from the development host. This way you won't have any surprises later on. You can do this by starting a REPL prompt and pressing the ESP32-C3's RESET button.
