@@ -210,7 +210,7 @@ Open a new file in VS Code and select HTML as the type. Paste the content from b
 Save the file locally by first creating a new directory called static and then naming the file hello.html
 
 ### Testing
-Prepare for testing by first creating the /static directory on the ESP32 with `mkdir`, then change directory and upload hello.html. Verify with `ls`.
+Prepare for testing by using `sync` to upload hello.html and its parent directory. Verify everything looks okay with `ls`.
 
 Open a REPL prompt in VS Code and reset the ESP32 just like the previous step.
 
