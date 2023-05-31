@@ -210,7 +210,17 @@ Open a new file in VS Code and select HTML as the type. Paste the content from b
 Save the file locally by first creating a new directory called static and then naming the file hello.html
 
 ### Testing
-Prepare for testing by using `sync` to upload hello.html and its parent directory. Verify everything looks okay with `ls`.
+Prepare for testing by using `sync` to upload hello.html and its parent directory. Verify everything looks okay with `ls`. You should see something similar to the example below. Remember hello.html is inside the static/ directory.
+
+```
+PS C:\Users\Dave\Desktop\API Project> py.exe -m mpremote connect COM5 fs ls /
+ls :/
+         478 boot.py
+          68 config.py
+           0 lib/
+         125 main.py
+           0 static/
+```
 
 Open a REPL prompt in VS Code and reset the ESP32 just like the previous step.
 
