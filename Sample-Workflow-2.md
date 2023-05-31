@@ -55,22 +55,22 @@ Visual Studio Code will open the new, empty file as a tab in the editor pane. VS
 Copy the code below and paste it into the editor window.
 
 ```
-from network import WLAN, AUTH_WPA2_PSK, AP_IF, STA_IF
-from time import ticks_ms
+from network import WLAN, STA_IF
+from time import ticks_diff, ticks_ms
 from config import WIFI_NAME, WIFI_PASS, WIFI_TIMEOUT
 
 wlan = WLAN(STA_IF)
 wlan.active(True)
-print('Connecting to WiFi...')
+print("Connecting to WiFi...", end='')
 wlan.connect(WIFI_NAME, WIFI_PASS)
 start_time = ticks_ms()
 while not wlan.isconnected():
     if (ticks_diff(ticks_ms(), start_time) > WIFI_TIMEOUT * 1000):
-        break
+        print(".", end='')
 if (wlan.isconnected()):
-    print(f'{wlan.ifconfig()[0]}')
+    print(f"\n{wlan.ifconfig()[0]}")
 else:
-    print('Timed out.')
+    print("Timed out.")
 ```
 
 Save the file locally (Either File > Save, or CTRL + S)
