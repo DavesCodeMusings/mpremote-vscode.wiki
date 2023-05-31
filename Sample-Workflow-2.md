@@ -65,7 +65,7 @@ print('Connecting to WiFi...')
 wlan.connect(WIFI_NAME, WIFI_PASS)
 start_time = ticks_ms()
 while not wlan.isconnected():
-    if (ticks_ms() - start_time > WIFI_TIMEOUT * 1000):
+    if (ticks_diff(ticks_ms(), start_time) > WIFI_TIMEOUT * 1000):
         break
 if (wlan.isconnected()):
     print(f'{wlan.ifconfig()[0]}')
