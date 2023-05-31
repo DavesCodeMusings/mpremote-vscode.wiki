@@ -138,12 +138,12 @@ app.run(debug=True)
 Save the file locally as main.py
 
 ### Testing
-Prepare for testing by uploading main.py to the root of ESP32's filesystem.
+Prepare for testing by uploading main.py to the root of ESP32's filesystem. You can use `cp` to upload just the main.py or `sync` to upload everything in the project directory, including main.py.
 
 #### Viewing Debug Output in VS Code
-1. Start a REPL prompt (CTRL + SHIFT + P, _repl_)
-2. Reset the ESP32 board
-3. Watch the VS Code terminal window
+1. Start a REPL prompt (CTRL + SHIFT + P, _repl_).
+2. Reset the ESP32 board using the RESET button.
+3. Watch the VS Code terminal window.
 
 You should see the ESP's IP address followed by a 'Listening' message showing that boot.py and main.py have executed successfully.
 
