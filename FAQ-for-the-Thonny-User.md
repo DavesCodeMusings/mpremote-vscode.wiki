@@ -29,7 +29,15 @@ The reason for this is to encourage keeping the "golden copy" of any code or oth
 Use the `MPRemote: Download file from remote filesystem` command to copy the file onto the development host.
 
 ### Where's my REPL prompt?
-Thonny always opens up a REPL (Read-Eval-Print-Loop) prompt in the shell window. The VS Code extension opens the REPL prompt in VS Code's terminal window. But, the extension shares the terminal windows with the MPRemote commands. Because of this, you have to start it manually with the command `MPRemote: REPL prompt (repl)` and exit it (_CTRL + X_) when you're done.
+Thonny always opens up a REPL (Read-Eval-Print-Loop) prompt in the shell window. The VS Code extension opens the REPL prompt in VS Code's terminal window. But, the extension shares the terminal windows with the MPRemote commands. Because of this, you have to start it manually with the command `MPRemote: Enter REPL prompt (repl)` and exit it (_CTRL + X_) when you're done.
+
+### My main.py has an infinite while loop. How to I break out of it?
+If you have your code wrapped in a _while True:_ loop, the MPRemote commands will appear unresponsive. You have to break out of the loop first.
+
+1. Use `MPRemote: Enter REPL prompt (repl)` to start a REPL prompt.
+2. Notice how there is no >>> displayed when the infinite loop is running.
+3. Press _CTRL + C_ to break out of the loop and return to the >>> prompt.
+4. Exit the REPL prompt (_CTRL + X_) before issuing other MPRemote commands.
 
 
 ### Why are the date and time wrong?
