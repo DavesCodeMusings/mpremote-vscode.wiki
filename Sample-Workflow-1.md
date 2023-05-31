@@ -85,7 +85,9 @@ Before uploading main.py to the ESP32-C3, you can test it using the copy that's 
 If all goes well, you'll see the NeoPixel light up blue. Otherwise, you'll need to debug.
 
 ### Uploading
-If you're satisfied with the way your program runs, you can copy it to the ESP32-C3's flash filesystem. The command is _MPRemote: Upload file to remote filesystem (cp)_ Select it from the command palette and main.py will be copied from the development host up to the root of the ESP32-C3's flash.
+If you're satisfied with the way your program runs, you can copy it to the ESP32-C3's flash filesystem. The command is _MPRemote: Upload file to remote filesystem (cp)_
+
+Select it from the command palette and main.py will be copied from the development host up to the root of the ESP32-C3's flash.
 
 Now, when you restart the device, main.py will run and your NeoPixel will light up.
 
