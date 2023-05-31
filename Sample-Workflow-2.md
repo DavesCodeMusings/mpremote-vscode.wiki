@@ -210,7 +210,7 @@ Prepare for testing by first creating the /static directory on the ESP32 with `m
 
 Open a REPL prompt in VS Code and reset the ESP32 just like the previous step.
 
-Use the URL in the browser that references the hello.html file. For example: _http://192.168.0.42/hello.txt_
+Use the URL in the browser that references the hello.html file. For example: _http://192.168.0.42/hello.html_
 
 You should see the Hello message in your browser. You can use the browser feature to view source to verify it is indeed the same HTML content as on the ESP32.
 
