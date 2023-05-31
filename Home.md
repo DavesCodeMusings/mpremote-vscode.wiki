@@ -273,3 +273,6 @@ https://github.com/DavesCodeMusings/mpremote-vscode/wiki/Sample-Workflow-1
 This scenario shows how to manage multiple files in a project that creates a small REST API on an ESP32-S3 as an example. It includes examples of uploading multiple files at once and using git for source control.
 
 https://github.com/DavesCodeMusings/mpremote-vscode/wiki/Sample-Workflow-2
+
+## Thanks!
+This tutorial and the MPRemote VS Code extension are built on the shoulders of giants. None of this would be possible without the excellent work by the MicroPython team, Python developers, the NodeJS project (language used by the VS code extension), Visual Studio Code developers, and scores of other people making the world a better place by sharing their knowledge and code.
