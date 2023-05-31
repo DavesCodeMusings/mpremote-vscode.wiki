@@ -88,7 +88,7 @@ If all goes well, you'll see the NeoPixel light up blue. Otherwise, you'll need 
 If you're satisfied with the way your program runs, you can copy it to the ESP32-C3's flash filesystem. The command is shown below.
 
 ```
-_MPRemote: Upload file to remote filesystem (cp)_
+MPRemote: Upload file to remote filesystem (cp)
 ```
 
 Select it from the command palette and main.py will be copied from the development host up to the root of the ESP32-C3's flash.
