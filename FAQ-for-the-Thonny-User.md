@@ -16,7 +16,7 @@ First, access the command palette by pressing CTRL + SHIFT + P. Then start typin
 Most commands will also have a shortcut name shown in parentheses. These shortcut names correspond directly to the equivalent MPRemote command-line parameter. Typing a shortcut at the command palette prompt is usually enough to take you straight to the command.
 
 ### How do I flash my microcontroller?
-MPRemote doesn't do that, but the [ESPTool Visual Studio Code Extension](https://marketplace.visualstudio.com/items?itemName=DavesCodeMusings.esptool) does.
+MPRemote doesn't do that, but the [ESPTool Visual Studio Code Extension](https://marketplace.visualstudio.com/items?itemName=DavesCodeMusings.esptool) does, at least for ESP32 microcontrollers.
 
 ### How do I save my Python code to the microcontroller?
 When saving a file in Thonny, you're given the choice of writing the file to _This computer_ or _MicroPython device_. You can open a new editor tab, create a file, and save it directly to the microcontroller's filesystem. You never have to save to your host computer.
