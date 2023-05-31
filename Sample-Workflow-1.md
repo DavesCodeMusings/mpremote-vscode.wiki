@@ -1,5 +1,3 @@
-**This tutorial is a work in progress**
-
 # Managing a One-File Project with VS Code and MPRemote
 This example consists of a single file (main.py) that is created and tested using Visual Studio Code and the MPRemote extension. The purpose is to a simple example of managing a project. To follow along, you will need the following:
 
