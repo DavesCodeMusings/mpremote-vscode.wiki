@@ -28,5 +28,9 @@ The reason for this is to encourage keeping the "golden copy" of any code or oth
 ### boot.py (or any other file) exists only on my MicroPython device. What do I do?
 Use the `MPRemote: Download file from remote filesystem` command to copy the file onto the development host.
 
+### Where's my REPL prompt?
+Thonny always opens up a REPL (Read-Eval-Print-Loop) prompt in the shell window. The VS Code extension opens the REPL prompt in VS Code's terminal window. But, the extension shares the terminal windows with the MPRemote commands. Because of this, you have to start it manually with the command `MPRemote: REPL prompt (repl)` and exit it (_CTRL + X_) when you're done.
+
+
 ### Why are the date and time wrong?
 Thonny has a default option of setting the MicroPython device's realtime clock using the time on the developement host. With the MPRemote extension, this is a manual step. `MPRemote: Set realtime clock to match host date-time (setrtc)`
