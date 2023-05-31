@@ -76,7 +76,7 @@ else:
 Save the file locally (Either File > Save, or CTRL + S)
 
 ### Storing WiFi credentials in config.py
-Notice the line in boot.py that reads `from config import WIFI_NAME, WIFI_PASS, WIFI_TIMEOUT`. For the Wifi connection to work, you'll need to supply your access point credentials in a file called config.py. Here's a sample:
+Notice the line in boot.py that reads `from config import WIFI_NAME, WIFI_PASS, WIFI_TIMEOUT`. For the WiFi connection to work, you'll need to supply your access point credentials in a file called config.py. Here's a sample:
 
 ```
 WIFI_NAME = 'MyAccessPointSSID'
