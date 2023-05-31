@@ -245,7 +245,7 @@ Notice how the Source Control icon indicates there are changes ready to be stage
 
 >The `sync` command mentioned above will automatically skip the .git directory, so you won't end up with .git on your microcontroller's filesystem.
 
-## Sumarizing the workflow
+## Summarizing the workflow
 The idea of working this way is to keep the "golden copy" of the code and data files on the development host. Edits are done on the development host using VS Code and uploaded to the microcontroller using the MPRemote extension. Any required modules are pulled down using mip.
 
 Advantages to this approach include:
