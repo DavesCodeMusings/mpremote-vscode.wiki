@@ -103,9 +103,13 @@ Start a REPL prompt (CTRL + SHIFT + P, _repl_) and then restart the ESP32 board 
 If all goes well, it will connect to WiFi and show the IP address. Exit the REPL prompt (CTRL-X) before moving on to the next step.
 
 ## Installing Module Dependencies
-The API in this example uses a MicroPython package called Thimble. It's installable with `mip` using the package name _github:DavesCodeMusings/thimble_
+The API in this example uses a MicroPython package called Thimble. It's installable with `mip` using the following package name.
 
-Use the MPRemote VS Code extension to install the module. You should see thimble.py in the /lib directory when the installation is complete.
+```
+github:DavesCodeMusings/thimble
+```
+
+Use the MPRemote VS Code extension's `mip` command to install the module. You should see thimble.py in the /lib directory when the installation is complete.
 
 ```
 PS D:\Users\Dave\src\mpremote-vscode> py.exe -m mpremote connect COM7 fs ls /lib
