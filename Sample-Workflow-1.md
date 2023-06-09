@@ -89,7 +89,9 @@ When editing the code, it's important to note changes are always made to the cop
     sleep(30)
 ```
 
-Save the file locally and repeat the Sync and REPL commands you used earlier. When you reset the board, you will now be treated to an entirely new traffic light color. _Congratulations if you've figured out the Easter egg hidden in the print statement for this last section._
+Save the file locally and repeat the Sync and REPL commands you used earlier. When you reset the board, you will now be treated to an entirely new traffic light color.
+
+_Congratulations if you've figured out the Easter egg hidden in the print statement for this last section._
 
 ## Source Control
 You can happily go on coding using the iterative process described above. You'll sleep soundly knowing the "golden copy" of your code is always on your development host instead of sitting on the flash filesystem of an easily lost microcontroller board. You can also take things one step further and use VS Code's git functionality.
