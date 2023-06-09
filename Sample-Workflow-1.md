@@ -73,7 +73,23 @@ In this step, you can see the output of the print statements and watch for any e
 2. Click the REPL button.
 3. Press the Reset button on your microcontroller.
 
-Notice the MPRemote command that runs in the terminal window and the resulting output from the microcontroller boot sequence and the print statements in main.py.
+Notice the MPRemote command that runs in the terminal window and the resulting output from the microcontroller boot sequence and the print statements in main.py. The NeoPixel on the board should cycle through the colors of a traffic signal. 
+
+## Modifying the Code
+When editing the code, it's important to note changes are always made to the copy on the development host and then uploaded, just like when we first created main.py. Working in this manner ensures the most up-to-date copy of the code is always on the development host.
+
+1. Exit the infinite while loop by clicking anywhere inside the terminal window and pressing _CTRL + C_.
+2. Press _CTRL + X_ to exit the REPL prompt.
+3. Go back to the editor window where main.py is open and append the following code after the amber light section.
+
+```
+    print("The Wind Cries Mary")
+    rgb[0] = (0, 0, 8)
+    rgb.write()
+    sleep(30)
+```
+
+Save the file locally and repeat the Sync and REPL commands you used earlier.
 
 
 
