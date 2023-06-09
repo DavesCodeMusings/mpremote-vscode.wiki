@@ -89,7 +89,8 @@ When editing the code, it's important to note changes are always made to the cop
     sleep(30)
 ```
 
-Save the file locally and repeat the Sync and REPL commands you used earlier.
+Save the file locally and repeat the Sync and REPL commands you used earlier. When you reset the board, you will now be treated to an entirely new traffic light color. _Congratulations if you can figure out the Easter egg hidden in the print statement for this last section._
+
 
 
 
