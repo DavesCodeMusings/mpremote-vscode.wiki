@@ -56,3 +56,25 @@ while True:
     sleep(3)
 ```
 _Figure 1: Using the NeoPixel as a traffic light._
+
+## Uploading the Code
+Save the file you just created before proceeding. Now we're going to upload _main.py_ to the microcontroller's flash filesystem.
+
+1. Click the snake icon again.
+2. Click the _Sync_ button.
+3. Read the message about overwriting and click OK.
+
+Notice how the VS Code Terminal Window shows the MPRemote command used to copy main.py to the microcotroller.
+
+## Testing the Code
+In this step, you can see the output of the print statements and watch for any errors.
+
+1. If you're not already looking at the MPREMOTE: GETTING STARTED pane, click the snake icon.
+2. Click the REPL button.
+3. Press the Reset button on your microcontroller.
+
+Notice the MPRemote command that runs in the terminal window and the resulting output from the microcontroller boot sequence and the print statements in main.py.
+
+
+
+
