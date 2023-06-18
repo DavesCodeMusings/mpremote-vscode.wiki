@@ -60,6 +60,13 @@ This simple example uploads only one file, but it would work just as well if tha
 
 Now use the `sync` command to upload everything. You should see hello.py as well as the public directory when you use `ls`. You'll need to use `chdir` to look inside /public/html.
 
+### Editor Window Context Menu
+The Serial Ports context menu has the majority of commands, but there are a couple available in the editor window's context menu. Right-click in any blank area of the editor window and look for MPRemote submenu. Here you will find the commands that deal specifically with the file that's currently open for editing.
+
+![image](https://github.com/DavesCodeMusings/mpremote-vscode/assets/61114342/0bef4013-2d8d-450b-8683-9db31c4b7dc5)
+
+_Figure 3: Editor Window Context Menu_
+
 ## Next Steps
 You can explore on your own. Most commands are in context menus, either by right-clicking on the serial port name or inside the editor window under the MPRemote submenu.
 
