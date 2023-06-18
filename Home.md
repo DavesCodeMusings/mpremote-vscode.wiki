@@ -9,7 +9,7 @@ You shouldn't, really. The extension doesn't do anything MPRemote can't do on it
 The extension can be installed from the [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/publishers/DavesCodeMusings). While you're there, check out my handy ESPTool extension to add point and click flashing capability for Espressif microcontrollers.
 
 ## How do I use it?
-Make sure you have the prerequisite Python and MPRemote python module installed on you development host. Then open up Visual Studio Code and install the MPRemote extension. Now you're ready to follow along on a quick tour of the main features.
+First, make sure you have the prerequisite Python and MPRemote python module installed on you development host. Then open up Visual Studio Code and install the MPRemote extension. Now you're ready to follow along on a quick tour of the main features.
 
 ### Serial Port Explorer Context Menu
 In VS Code's Explorer pane, toward the bottom, you will see a new view labeled SERIAL PORTS. This is where you will find your MicroPython devices. Click to expand it if it isn't already and you'll see serial port names for every device detected.
