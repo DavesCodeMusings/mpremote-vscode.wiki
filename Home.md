@@ -70,7 +70,5 @@ The Serial Ports context menu has the majority of commands, but there are a coup
 _Figure 3: Editor Window Context Menu_
 
 ## Next Steps
-You can explore on your own. Most commands are in context menus, either by right-clicking on the serial port name or inside the editor window under the MPRemote submenu.
-
-There are also some sample workflows in the wiki that will give you a more detailed look at how you can use the extension to add joy to your day-to-day coding.
+You can explore on your own. Most commands are in context menus, either by right-clicking on the serial port name, inside the editor window or file explorer pane under the MPRemote submenu. There are also some sample workflows in the wiki that will give you a more detailed look at how you can use the extension to add joy to your day-to-day coding.
  
