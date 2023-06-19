@@ -1,3 +1,5 @@
+# MPRemote Visual Studio Code Extension
+
 ## What is it?
 
 The goal of the MPRemote extension for Visual Studio Code is to give easy point and click access to many of the functions of the MicroPython project's MPRemote command-line tool. Rather than typing commands in a separate window, you simply navigate to them using the VS Code user interface.
