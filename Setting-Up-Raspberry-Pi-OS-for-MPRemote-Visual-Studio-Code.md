@@ -74,6 +74,8 @@ ___
 
 _Figure 8: Default options showing the Micro SD will be ejected when writing is finished_
 
+___
+
 ![Imager Writing](https://github.com/DavesCodeMusings/mpremote-vscode/assets/61114342/c8d3ca0a-c222-435d-b7dd-179cc420533b)
 
 _Figure 9: Raspberry Pi Imager writing after all options have been selected_
