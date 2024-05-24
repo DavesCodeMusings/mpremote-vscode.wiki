@@ -94,7 +94,7 @@ Booting could take several minutes the first time. If you see a Raspberry Pi Des
 ## Initial Update of the Operating System
 Staying current on Operating System updates is key to maintaining a stable and secure environment. This step shows how to update Raspberry Pi OS using command-line tools. This can either be done by opening a command prompt from the Raspberry Pi Desktop or you can use Secure Shell (SSH) from a remote machine to do this.
 
-The first update will take some time. After the first update, establish a habit of weekly updates. This will not only keep you secure, it will shorten the time required for each update.
+The first update can take a significant amount of time, particularly on older Raspberry Pi models. After the first update, establish a habit of weekly updates. This will not only keep your OS secure, it will shorten the time required for each update.
 
 1. Open a command prompt (either from the desktop or using SSH.)
 2. Update the list of available software with `sudo apt-get update`
@@ -116,4 +116,4 @@ Do you want to continue? [Y/n] y
 
 $ sudo shutdown -r now
 
-``` 
+```
