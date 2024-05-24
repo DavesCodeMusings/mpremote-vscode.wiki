@@ -125,3 +125,40 @@ Do you want to continue? [Y/n] y
 $ sudo shutdown -r now
 The system will reboot now!
 ```
+
+## Installing MPRemote for Python 3
+This section will concentrate on installing the MPRemote command-line tool that the MPRemote Visual Studio extension will use. The steps here assume you have Raspberry Pi OS installed and have applied the latest updates for the Raspberry Pi OS. If you haven't done that, see the sections above.
+
+All steps are shown using command-line, either from a terminal launched from the Raspberry Pi desktop or from a Secure Shell (SSH) connection.
+
+1. Install the pipx python package tool with the command `sudo apt-get install pipx`
+2. Install mpremote using pipx with the command `pipx install mpremote`
+3. Ensure mpremote can be run easily using the command `pipx ensurepath`
+4. Re-apply login settings with `source ~/.bashrc`
+5. Test with the command `mpremote` (This will give an error, because no MicroPython device is plugged in, but that's okay.)
+
+Successful installation and testing will look like the example below.
+
+```
+$ sudo apt-get install pipx
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following additional packages will be installed:
+Do you want to continue? [Y/n] y
+
+$ pipx install mpremote
+  installed package mpremote 1.22.0, installed using Python 3.11.2
+  These apps are now globally available
+    - mpremote
+
+$ pipx ensurepath
+Success!
+
+$ source ~/.bashrc
+
+$ mpremote u2
+failed to access /dev/ttyUSB0 (it may be in use by another program)
+```
+
+The failure message is due to no MicroPython device being plugged into USB. This is okay to ignore for now.
