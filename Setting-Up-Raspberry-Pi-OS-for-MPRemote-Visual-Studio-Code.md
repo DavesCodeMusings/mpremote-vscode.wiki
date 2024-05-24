@@ -203,3 +203,25 @@ $ code --list-extensions
 davescodemusings.esptool
 davescodemusings.mpremote
 ```
+
+>## Optionally Enabling VNC Connection
+>VSCode is a graphical user interface (GUI) program. If you want to use it remotely (i.e. without the monitor, keyboard, and mouse attached tot he Pi) you can enable remote access with VNC.
+>
+>The following guide on raspberrypi.com explains how to do it:
+>
+>https://www.raspberrypi.com/documentation/computers/remote-access.html#enable-the-vnc-server-on-the-command-line
+
+## Next Steps
+Congratulations on getting your Raspberry Pi configured for MicroPython development using Visual Studio Code. And give yourself an extra pat on the back if you upcycled an older, discarded Pi for this purpose.
+
+Now you're ready to explore MicroPython programming on microcontrollers.
+
+Information about MicroPython can be found on their web site:
+
+https://micropython.org/
+
+Documentation for Espressif's ESP32C development board is here:
+
+https://docs.espressif.com/projects/esp-idf/en/latest/esp32c3/hw-reference/esp32c3/user-guide-devkitc-02.html
+
+Happy Coding!
