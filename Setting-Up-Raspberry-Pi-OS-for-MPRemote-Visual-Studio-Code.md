@@ -27,28 +27,48 @@ If a picture is worth one-thousand words, this section is priceless. These scree
 
 ![Imager App on Windows](https://github.com/DavesCodeMusings/mpremote-vscode/assets/61114342/5f6525e1-2d22-4a0a-8d0e-3c7128e6bf6d)
 
-_Figure 1: Finding the App (Windows OS example)_
+_Figure 1: Finding the app (Windows OS example)_
+
+___
 
 ![Imager Start-Up](https://github.com/DavesCodeMusings/mpremote-vscode/assets/61114342/a7818dcc-4cc4-481c-89ed-d208b6213198)
 
-_Figure 2: Raspberry Pi Imager Awaiting Your Choices_
+_Figure 2: Raspberry Pi Imager started up and awaiting your choices_
+
+___
 
 ![Imager Choose Device](https://github.com/DavesCodeMusings/mpremote-vscode/assets/61114342/30cdebc0-1231-4fc2-b6ea-c64cbf04d6ad)
 
-_Figure 3: Choosing a Device of Raspberry Pi 2_
+_Figure 3: Choosing a device of Raspberry Pi 2_
+
+___
 
 ![Imager Choose OS](https://github.com/DavesCodeMusings/mpremote-vscode/assets/61114342/a6fd173e-babd-4395-99a2-900c30eed8f9)
 
 _Figure 4: Choosing a 32-bit OS for Raspbery Pi 2_
 
+___
+
 (TODO: Get screenshot.)
 
 _Figure 5: Choosing the Micro SD card_
 
+___
+
 ![Imager OS Customization General](https://github.com/DavesCodeMusings/mpremote-vscode/assets/61114342/b75b74bb-1a45-48e6-96b4-3f8572c35cb7)
 
-_Figure 6: The General Tab of Customization (CTRL + SHIFT + X)_
+_Figure 6: The General tab of customization (CTRL + SHIFT + X)_
+
+___
 
 ![Imager OS Customization Services](https://github.com/DavesCodeMusings/mpremote-vscode/assets/61114342/7c08db2b-a062-47e6-a3af-5f7504e89645)
 
-_Figure 7: The Services Tab for Enabling Secure Shell (SSH) Connections_
+_Figure 7: The Services tab for enabling Secure Shell (SSH) connections if desired_
+
+___
+
+![Imager OS Customization Options Leave Default](https://github.com/DavesCodeMusings/mpremote-vscode/assets/61114342/8a05ead2-9972-46e5-9183-d7d41c843b03)
+
+_Figure 8: Default options showing the Micro SD will be ejected when writing is finished_
+
+## Booting Your Raspberry Pi
