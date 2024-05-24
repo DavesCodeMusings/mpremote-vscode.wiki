@@ -1,4 +1,4 @@
-This page details the steps for setting up a Raspberry Pi board for MicroPython development using Visual Studio Code and the MPRemote VS Code extension. Some knowledge of Raspberry Pi is assumed. The steps are geared toward reusing older generations of donated Raspberry Pi hardware. The procedure is tested on a 32-bit Raspberry Pi 2 with 1G of RAM.
+This page details the steps for setting up a Raspberry Pi board for MicroPython development using Visual Studio Code and the MPRemote VS Code extension. Some knowledge of Raspberry Pi is assumed, but most steps should have plenty of detail for the first time user. The steps are geared toward reusing older generations of donated Raspberry Pi hardware. The procedure is tested on a 32-bit Raspberry Pi 2 with 1G of RAM.
 
 This step will require the following:
 * A PC or Mac with a Micro SD card slot (or appropriate adapter.)
@@ -91,3 +91,29 @@ After writing the Raspberry Pi OS image, you can remove the Micro SD card from y
 
 Booting could take several minutes the first time. If you see a Raspberry Pi Desktop logo on the monitor, things are moving in the right direction. Just be patient.
 
+## Initial Update of OS
+Staying current on Operating System updates is key to maintaining a stable and secure environment. This step shows how to update Raspberry Pi OS using command-line tools. This can either be done by opening a command prompt from the Raspberry Pi Desktop or you can use Secure Shell (SSH) from a remote machine to do this.
+
+The first update will take some time. After the first update, establish a habit of weekly updates. This will not only keep you secure, it will shorten the time required for each update.
+
+1. Open a command prompt (either from the desktop or using SSH.)
+2. Update the list of available software with `sudo apt-get update`
+3. Install any available upgrades with `sudo apt-get upgrade`
+4. Reboot the system when finished.
+
+A successful update will look like the following example, though much of the output has been trimmed for brevity.
+
+```
+$ sudo apt-get update
+Reading package lists... Done
+
+$ sudo apt-get upgrade
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following additional packages will be installed:
+Do you want to continue? [Y/n] y
+
+$ sudo shutdown -r now
+
+``` 
