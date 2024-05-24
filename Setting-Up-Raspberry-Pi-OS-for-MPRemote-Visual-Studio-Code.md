@@ -23,7 +23,9 @@ There are three things you must choose to create a Micro SD card for use with yo
 4. Choose additional configuration options. Press CTRL + SHIFT + X to bring up the super secret options page. Visit each tab and fill in as appropriate.
 
 ## Raspberry Pi Imager Screenshots
-If a picture is worth one-thousand words, this section is priceless. These screenshots give some examples of what to expect while using the Raspberry Pi Imager. Go ahead and scroll past if this isn't your first time using Raspberry Pi Imager.
+If a picture is worth one-thousand words, this section is priceless. These screenshots give some examples of what to expect while using the Raspberry Pi Imager. Choices shown are for the older Raspberry Pi 2 hardware. If you're using a 2nd generation Pi 3 or later, you'll want to select a 64-bit OS.
+
+If this isn't your first time using Raspberry Pi Imager, go ahead and scroll past the pictures.
 
 ![Imager App on Windows](https://github.com/DavesCodeMusings/mpremote-vscode/assets/61114342/5f6525e1-2d22-4a0a-8d0e-3c7128e6bf6d)
 
