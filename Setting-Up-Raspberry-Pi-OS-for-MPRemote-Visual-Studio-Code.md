@@ -162,3 +162,18 @@ failed to access /dev/ttyUSB0 (it may be in use by another program)
 ```
 
 The failure message is due to no MicroPython device being plugged into USB. This is okay to ignore for now.
+
+## Installing Visual Studio Code
+Visual Studio Code installation is similar to installing other system software on Raspberry Pi OS. The command is simply:
+
+```
+sudo apt-get install code
+```
+
+For additional information about installing, see this guide for Visual Studio Code on Raspberry Pi OS:
+
+https://code.visualstudio.com/docs/setup/raspberry-pi
+
+For tutorials on how to use VS Code, see the Getting Started videos.
+
+https://code.visualstudio.com/docs/getstarted/introvideos
