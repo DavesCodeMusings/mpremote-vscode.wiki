@@ -11,7 +11,7 @@ You may skip this step if this isn't the first time you're flashing a Micro SD c
 2. Install the tool by double-clicking the installer file.
 3. To run the tool, find Raspberry Pi Imager in the list of installed applications for your PC.
 
-## Understanding the Procedure
+## Understanding the Raspberry Pi Imager
 If this is your first time using Raspberry Pi Imager, learn more about it by reading and watching the short video on the [Raspberry Pi Imager announcement page](https://www.raspberrypi.com/news/raspberry-pi-imager-imaging-utility/). Keep in mind there have been improvements made to the tool since the vdeo, so things will look slightly different. This differences will be highlighted in the procedure below.
 
 ## Selecting the Appropriate Options for the Raspberry Pi Imager
