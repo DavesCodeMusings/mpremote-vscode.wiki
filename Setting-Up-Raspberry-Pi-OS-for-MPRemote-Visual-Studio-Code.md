@@ -177,3 +177,24 @@ https://code.visualstudio.com/docs/setup/raspberry-pi
 For tutorials on how to use VS Code, see the Getting Started videos.
 
 https://code.visualstudio.com/docs/getstarted/introvideos
+
+## Installing the MPRemote VS Code Extension
+You have the option of installing from within Visual Studio Code, or you can install from the Raspberry Pi OS command-line.
+
+An example of a successful command-line installation is shown here.
+
+```
+$ code --install-extension DavesCodeMusings.MPRemote
+Installing extensions...
+Installing extension 'davescodemusings.mpremote'...
+Extension 'davescodemusings.mpremote' v1.21.11 was successfully installed.
+```
+
+If you are using the ESP family of microcontrollers, you may benefit from installing the ESPTool VS Code extension as well.
+
+```
+$ code --install-extension DavesCodeMusings.ESPTool
+Installing extensions...
+Installing extension 'davescodemusings.esptool'...
+Extension 'davescodemusings.esptool' v1.2.0 was successfully installed.
+```
