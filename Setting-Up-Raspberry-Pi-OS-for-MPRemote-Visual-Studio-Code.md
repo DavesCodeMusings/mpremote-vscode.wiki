@@ -126,7 +126,7 @@ $ sudo shutdown -r now
 The system will reboot now!
 ```
 
-## Installing MPRemote for Python 3
+## Installing MPRemote for MicroPython
 This section will concentrate on installing the MPRemote command-line tool that the MPRemote Visual Studio extension will use. The steps here assume you have Raspberry Pi OS installed and have applied the latest updates for the Raspberry Pi OS. If you haven't done that, see the sections above.
 
 All steps are shown using command-line, either from a terminal launched from the Raspberry Pi desktop or from a Secure Shell (SSH) connection.
@@ -162,6 +162,19 @@ failed to access /dev/ttyUSB0 (it may be in use by another program)
 ```
 
 The failure message is due to no MicroPython device being plugged into USB. This is okay to ignore for now.
+
+## Optionally Installing ESPTool
+If you're using Espressif ESP32 devices as your microcontrollers, ESPTool provides the ability to flash their firmware with MicroPython. It's installed with pipx, similar to the way MPRemote is installed.
+
+```
+$ pipx install mpremote
+  installed package mpremote 1.22.0, installed using Python 3.11.2
+  These apps are now globally available
+    - esp_rfc2217_server.py
+    - espefuse.py
+    - espsecure.py
+    - esptool.py
+```
 
 ## Installing Visual Studio Code
 Visual Studio Code installation is similar to installing other system software on Raspberry Pi OS. The command is simply:
