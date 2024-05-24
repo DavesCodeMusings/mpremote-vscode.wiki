@@ -72,4 +72,18 @@ ___
 
 _Figure 8: Default options showing the Micro SD will be ejected when writing is finished_
 
+![Imager Writing](https://github.com/DavesCodeMusings/mpremote-vscode/assets/61114342/c8d3ca0a-c222-435d-b7dd-179cc420533b)
+
+_Figure 9: Raspberry Pi Imager writing after all options have been selected_
+
 ## Booting Your Raspberry Pi
+After writing the Raspberry Pi OS image, you can remove the Micro SD card from your PC and insert it into the slot on the Raspberry Pi.
+
+1. Ensure the Raspberry Pi is not plugged into power.
+2. Insert the Micro SD card into the slot taking care to orient it the correct way.
+3. Attach an HDMI monitor with the appropriate cable for your device (standard or micro HDMI).
+4. Plug in an appropriate power supply for your device (Official Raspberry Pi or Canakit power supplies are a good choice.)
+5. Watch the monitor for signs of life.
+
+Booting could take several minutes the first time. If you see a Raspberry Pi Desktop logo on the monitor, things are moving in the right direction. Just be patient.
+
