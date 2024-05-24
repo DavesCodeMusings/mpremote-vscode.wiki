@@ -49,7 +49,8 @@ _Figure 4: Choosing a 32-bit OS for Raspbery Pi 2_
 
 ___
 
-(TODO: Get screenshot.)
+![Imager Choose Storage](https://github.com/DavesCodeMusings/mpremote-vscode/assets/61114342/c100d298-17d7-4aec-bad3-0c6ebff6abeb)
+
 
 _Figure 5: Choosing the Micro SD card_
 
