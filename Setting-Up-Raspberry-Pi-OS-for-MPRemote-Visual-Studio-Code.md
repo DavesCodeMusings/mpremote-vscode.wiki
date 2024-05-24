@@ -1,20 +1,29 @@
 This page details the steps for setting up a Raspberry Pi board for MicroPython development using Visual Studio Code and the MPRemote VS Code extension. Some knowledge of Raspberry Pi is assumed, but most steps should have plenty of detail for the first time user. The steps are geared toward reusing older generations of donated Raspberry Pi hardware. The procedure is tested on a 32-bit Raspberry Pi 2 with 1G of RAM.
 
-This step will require the following:
+The steps here will require the following:
 * A PC or Mac with a Micro SD card slot (or appropriate adapter.)
-* Access to the internet for downloading.
+* Access to the internet.
 
-## Installing and Running the Raspberry Pi Imager
-You may skip this step if this isn't the first time you're flashing a Micro SD card with Raspberry Pi OS.
+## Creating a Raspberry Pi OS Micro SD Card
+Raspberry Pi Operating System installation is different than a typical PC or Mac. The procedure for Raspberry Pi is to write an operating system image to a Micro SD card and then use the Micro SD card to boot the device. This requires the following steps:
+
+1. Installing and running the Raspberry Pi Imager tool.
+2. Configuring Raspberry Pi Imager options.
+3. Writing the OS image.
+
+### Installing and Running the Raspberry Pi Imager
+You may skip this step if Raspberry Pi Imager is already installed.
 
 1. Visit https://www.raspberrypi.com/software/ to download the version of the tool for your operating system.
 2. Install the tool by double-clicking the installer file.
 3. To run the tool, find Raspberry Pi Imager in the list of installed applications for your PC.
 
-## Understanding the Raspberry Pi Imager
+If this isn't your first experience with Raspberry Pi Imager, go ahead and scroll down to the section entitled [Booting Your Raspberry Pi](https://github.com/DavesCodeMusings/mpremote-vscode/wiki/Setting-Up-Raspberry-Pi-OS-for-MPRemote-Visual-Studio-Code#booting-your-raspberry-pi).
+
+### Understanding the Raspberry Pi Imager
 If this is your first time using Raspberry Pi Imager, learn more about it by reading and watching the short video on the [Raspberry Pi Imager announcement page](https://www.raspberrypi.com/news/raspberry-pi-imager-imaging-utility/). Keep in mind there have been improvements made to the tool since the vdeo, so things will look slightly different. This differences will be highlighted in the procedure below.
 
-## Selecting the Appropriate Options for the Raspberry Pi Imager
+### Selecting the Appropriate Options for the Raspberry Pi Imager
 There are three things you must choose to create a Micro SD card for use with your Raspberry Pi. There is also a fourth grouping of options that will pre-configure the system for you.
 
 1. Choose the Raspberry Pi device. Because there are several generations of Raspberry Pi, it's important to get this right.
@@ -22,10 +31,8 @@ There are three things you must choose to create a Micro SD card for use with yo
 3. Choose the storage device. This is the easiest step. It is the Micro SD card on your system and is often the only device in the list.
 4. Choose additional configuration options. Press CTRL + SHIFT + X to bring up the super secret options page. Visit each tab and fill in as appropriate.
 
-## Raspberry Pi Imager Screenshots
+### Raspberry Pi Imager Screenshots
 If a picture is worth a thousand words, this section is money in the bank. These screenshots give some examples of what to expect while using the Raspberry Pi Imager. Choices shown are for the older Raspberry Pi 2 hardware. If you're using a 2nd generation Pi 3 or later, you'll want to select a 64-bit OS.
-
-If this isn't your first time using Raspberry Pi Imager, go ahead and scroll past the pictures to the section entitled [Booting Your Raspberry Pi](https://github.com/DavesCodeMusings/mpremote-vscode/wiki/Setting-Up-Raspberry-Pi-OS-for-MPRemote-Visual-Studio-Code#booting-your-raspberry-pi).
 
 ![Imager App on Windows](https://github.com/DavesCodeMusings/mpremote-vscode/assets/61114342/5f6525e1-2d22-4a0a-8d0e-3c7128e6bf6d)
 
