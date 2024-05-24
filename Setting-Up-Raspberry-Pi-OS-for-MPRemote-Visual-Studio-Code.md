@@ -2,6 +2,7 @@ This page details the steps for setting up a Raspberry Pi board for MicroPython 
 
 The steps here will require the following:
 * A PC or Mac with a Micro SD card slot (or appropriate adapter.)
+* A network connection (WiFi or RJ-45, depending on model of Raspberry Pi.)
 * Access to the internet.
 
 ## Creating a Raspberry Pi OS Micro SD Card
@@ -21,7 +22,7 @@ You may skip this step if Raspberry Pi Imager is already installed.
 If this isn't your first experience with Raspberry Pi Imager, go ahead and scroll down to the section entitled [Booting Your Raspberry Pi](https://github.com/DavesCodeMusings/mpremote-vscode/wiki/Setting-Up-Raspberry-Pi-OS-for-MPRemote-Visual-Studio-Code#booting-your-raspberry-pi).
 
 ### Understanding the Raspberry Pi Imager
-If this is your first time using Raspberry Pi Imager, learn more about it by reading and watching the short video on the [Raspberry Pi Imager announcement page](https://www.raspberrypi.com/news/raspberry-pi-imager-imaging-utility/). Keep in mind there have been improvements made to the tool since the vdeo, so things will look slightly different. This differences will be highlighted in the procedure below.
+If this is your first time using Raspberry Pi Imager, learn more about it by reading and watching the short video on the [Raspberry Pi Imager announcement page](https://www.raspberrypi.com/news/raspberry-pi-imager-imaging-utility/). Keep in mind there have been improvements made to the tool since the video was published, so things will look slightly different. This differences will be highlighted in the procedure below.
 
 ### Selecting the Appropriate Options for the Raspberry Pi Imager
 There are three things you must choose to create a Micro SD card for use with your Raspberry Pi. There is also a fourth grouping of options that will pre-configure the system for you.
@@ -122,5 +123,5 @@ The following additional packages will be installed:
 Do you want to continue? [Y/n] y
 
 $ sudo shutdown -r now
-
+The system will reboot now!
 ```
