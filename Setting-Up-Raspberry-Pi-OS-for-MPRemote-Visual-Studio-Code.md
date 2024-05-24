@@ -198,3 +198,11 @@ Installing extensions...
 Installing extension 'davescodemusings.esptool'...
 Extension 'davescodemusings.esptool' v1.2.0 was successfully installed.
 ```
+
+Verify currently installed extensions.
+
+```
+$ code --list-extensions
+davescodemusings.esptool
+davescodemusings.mpremote
+```
