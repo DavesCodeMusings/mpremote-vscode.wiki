@@ -157,7 +157,7 @@ Success!
 
 $ source ~/.bashrc
 
-$ mpremote u2
+$ mpremote
 failed to access /dev/ttyUSB0 (it may be in use by another program)
 ```
 
