@@ -91,7 +91,7 @@ After writing the Raspberry Pi OS image, you can remove the Micro SD card from y
 
 Booting could take several minutes the first time. If you see a Raspberry Pi Desktop logo on the monitor, things are moving in the right direction. Just be patient.
 
-## Initial Update of OS
+## Initial Update of the Operating System
 Staying current on Operating System updates is key to maintaining a stable and secure environment. This step shows how to update Raspberry Pi OS using command-line tools. This can either be done by opening a command prompt from the Raspberry Pi Desktop or you can use Secure Shell (SSH) from a remote machine to do this.
 
 The first update will take some time. After the first update, establish a habit of weekly updates. This will not only keep you secure, it will shorten the time required for each update.
