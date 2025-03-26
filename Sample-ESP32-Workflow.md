@@ -126,18 +126,25 @@ Next, follow these steps to clone a repository.
 
 1. Select the source control navigation icon or use _Ctrl+Shift+G_ to open the source control pane.
 2. Click _Clone Repository_.
-3. For the repository URL, enter https://github.com/DavesCodeMusings/BTHome-MicroPython.git
+3. For the repository URL, enter https://github.com/DavesCodeMusings/mpremote-vscode-practice.git
 4. Select a directory on your development to hold the cloned files.
 
 Once you have a local copy of the files, use _Upload all project files to remote filesystem (sync)_ to copy everything to the microcontroller flash file system.
 
-> There's a lot of extra junk, like screenshots and markdown documents, but bear with me for now.
+> There's a lot of extra junk, like a README file, a LICENSE file, and a couple of directories, but bear with me for now.
 
 When the sync is done, enter the REPL prompt with _Enter REPL prompt (repl)_ and reset the microcontroller.
 
-You'll be treated to a lovely error message that says, "ImportError: no module named 'aioble'." We'll fix that in the next section.
+___
+
+**Work in progress**
+
+___
+
 
 ## Installing Required Modules
+You'll be treated to a lovely error message that says, "ImportError: no module named 'aioble'." We'll fix that in the next section.
+
 The reason for the error in the previous step is because the project uses Bluetooth and requires the aioble module to be installed. Installation is easy using MicroPython's package manager, mip.
 
 Here's how:
