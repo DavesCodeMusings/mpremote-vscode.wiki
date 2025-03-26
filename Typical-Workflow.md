@@ -170,7 +170,6 @@ Next time you use _Upload all project files to remote filesystem (sync)_, watch 
 ## Next Steps
 Rather than cloning and running sample code, you'll probably be writing your own MicroPython and publishing it to your own GitHub repository. Using VS Code's built-in git functionality makes this easy. Using the ESPTool and MPRemote VS Code extensions makes development and debugging a point and click process. Once you're done, commit your changes and push to your repository.
 
-Consider using the src directory option for the extension to organize your code and avoid cluttering your flash file system.
+Consider setting the src directory in the extension's options to organize your code and avoid cluttering your flash file system.
 
 Explore the other extension options in VS Code to customize your experience and easy your workflow. Serial port skip is a handy option if you are continuously prompted for non-MicroPython devices plugged into your development host.
- 
