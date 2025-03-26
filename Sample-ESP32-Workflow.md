@@ -3,11 +3,11 @@ This document will take you through flashing a new ESP32 with MicroPython and up
 
 ## Prerequisites
 You will need Visual Studio Code installed on your development host, obviously. You will also need the following:
-* Python
-* The Python module ESPTool
-* The Python module MPRemote
-* An new ESP32 (or one you don't care about overwriting)
-* The latest MicroPython firmware file for your ESP32
+* [Python](https://www.python.org/)
+* The Python module [ESPTool](https://pypi.org/project/esptool/)
+* The Python module [MPRemote](https://pypi.org/project/mpremote/)
+* An new [ESP32 dev board](https://www.espressif.com/en/products/socs/esp32) (or one you don't care about overwriting)
+* The latest [MicroPython firmware file for your ESP32](https://micropython.org/download/?mcu=esp32)
 
 As a test, try running ESPTool and MPRemote, each with the --help option, just to ensure everything works.
 
@@ -27,7 +27,7 @@ $ python3 -m mpremote --help
 
 If you can't run these commands successfully from your host's shell prompt, the VS Code extension will likely fail as well. Troubleshoot any problems before moving on.
 
-## Navigting the Extension
+## Navigating the Extension
 The VS Code extensions for ESPTool and MPRemote both use context menus (right-click) to perform tasks. Operations on the microcontroller are done via the context menu on the microcontroller's serial port.
 
 Access the VS Code Explorer pane by clicking the files icon or using the _Ctrl+Shift+E_ keyboard shortcut. Look toward the bottom for a heading of _SERIAL PORTS_. Expand SERIAL PORTS (if it's not already) and look for your device's port. On Windows it will be COM3 or similar. Linux uses a path like /dev/ttyS0.
