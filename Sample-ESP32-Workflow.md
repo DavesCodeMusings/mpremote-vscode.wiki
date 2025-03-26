@@ -34,6 +34,7 @@ Access the VS Code Explorer pane by clicking the files icon or using the _Ctrl+S
 
 Right-click on the serial port to see the available options on the context menu.
 
+
 ## Flashing with MicroPython
 With the ESPTool VS Code extension installed, one of the options on the serial port context menu is _Write firmware file (write_flash)_ . Choose this option to prepare the ESP32 with a new MicroPython firmware image.
 
