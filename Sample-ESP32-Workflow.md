@@ -224,7 +224,7 @@ Now, start another REPL prompt and reset the microcontroller. You should see mes
 
 What you're seeing is the debug output from a Bluetooth beacon sending out mocked-up data for temperature and humidity readings. This will repeat every few minutes.
 
-> If you have a Bluetooth scanner app like [nRF connect](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp) and you're curious, you can see the beacon on your mobile phone as the device _DIY-sensor_. The sensor becomes unavailable when it goes to sleep, so time your scans accordingly.
+> If you have a Bluetooth scanner app like [nRF connect](https://www.nordicsemi.com/Products/Development-tools/nRF-Connect-for-mobile) and you're curious, you can see the beacon on your mobile phone as the device _DIY-sensor_. The sensor becomes unavailable when it goes to sleep, so time your scans accordingly.
 
 Reset the microcontroller and press CTRL+C from the REPL prompt to break out of the program.
 
