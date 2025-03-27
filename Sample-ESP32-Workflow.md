@@ -109,9 +109,11 @@ Create a new Python file in VS Code like the example below.
 print("Hello World!")
 ```
 
+Save the file in your project folder as main.py.
+
 ![save-main-py](images/save-main-py.png)
 
-Save the file in your project folder as main.py. Then, use _Upload all project files to remote filesystem (sync)_.
+Then, use _Upload all project files to remote filesystem (sync)_.
 
 Click OK on the confirmation dialog and watch the terminal window. You'll see a message saying boot.py is up to date and another one showing your main.py being copied.
 
