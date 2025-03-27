@@ -190,11 +190,24 @@ Now, run the _Upload all project files to remote filesystem (sync)_ again and wa
 
 ![only-src-files](images/only-src-files.png)
 
+> Be aware that once the Src Directory option is set for the extension, it will affect all projects. It's not possible to mix and match some with the src subdirectory and some without.
+
+We're done with the mpremote-vscode-practice project, so you can close the folder in VS Code and delete the underlying directory if you wish. In the next section we'll use a project that already has the src subdirectory, so leave the extension option set.
+
 ___
-**Under construction from here on down!***
+**Under construction from here on down!**
 ___
 
 ## Installing Required Modules
+In this section, we'll start with another cloned GitHub project. This is also a good chance to test your understanding of what you've learned so far.
+
+Here's what you need to do:
+1. Re-flash your ESP32 with MicroPython firmware to start fresh. 
+2. Clone the repository https://github.com/DavesCodeMusings/BTHome-MicroPython.git
+3. Sync all Python files to the ESP32.
+4. Start a REPL prompt.
+5. Reset the ESP32 and watch the output.
+
 Instead of a running program, you'll see a lovely error message that says, "ImportError: no module named 'aioble'." We'll fix that in the next section.
 
 The reason for the error in the previous step is because the project uses Bluetooth and requires the aioble module to be installed. Installation is easy using MicroPython's package manager, mip.
