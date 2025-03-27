@@ -113,7 +113,7 @@ Then, save the file in your project folder as main.py.
 
 ![save-main-py](images/save-main-py.png)
 
-Finally, use _Upload all project files to remote filesystem (sync)_.
+Finally, use the serial port context menu to select _Upload all project files to remote filesystem (sync)_.
 
 ![sync-all-files](images/sync-all-files.png)
 
@@ -127,6 +127,8 @@ Now choose _List files on remote filesystem (ls)_ and if you want, _Show content
 There are two ways to run your MicroPython code.
 
 For simple projects like the Hello World example that only contains main.py, you can right-click on anywhere in the VS Code editor pane and choose _MPRemote > Run file on demote device (run)_ from the context menu. Do this now and watch the terminal window for output.
+
+![run-on-remote-device](images/run-on-remote-device.png)
 
 For more complex project that make use of multiple files, you can start a REPL prompt and reset the microcontroller. Try it by following the steps below.
 
