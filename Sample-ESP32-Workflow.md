@@ -137,6 +137,8 @@ For more complex project that make use of multiple files, you can start a REPL p
 3. Reset your microcontroller with the reset button.
 4. Watch the terminal window for boot-up messages and the Hello World output.
 
+![repl-hello-world](images/repl-hello-world.png)
+
 After the program runs, control returns to the REPL prompt. Exit the REPL with CTRL+X before selecting any additional commands from the MPRemote extension menus. If you forget, you're going to see syntax errors, because the REPL doesn't understand the operating system commands being sent.
 
 ## Using and Enjoying Git Integration
