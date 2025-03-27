@@ -194,10 +194,6 @@ Now, run the _Upload all project files to remote filesystem (sync)_ again and wa
 
 We're done with the mpremote-vscode-practice project, so you can close the folder in VS Code and delete the underlying directory if you wish. In the next section we'll use a project that already has the src subdirectory, so leave the extension option set.
 
-___
-**Under construction from here on down!**
-___
-
 ## Installing Required Modules
 In this section, we'll start with another cloned GitHub project on a freshly flashed ESP32. This is a good chance to review and test your understanding of what you've learned so far.
 
