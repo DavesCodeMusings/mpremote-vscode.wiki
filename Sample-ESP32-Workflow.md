@@ -153,21 +153,40 @@ Next, follow these steps to clone a repository.
 3. For the repository URL, enter https://github.com/DavesCodeMusings/mpremote-vscode-practice.git
 4. Select a directory on your development to hold the cloned files.
 
+![practice-repo](images/practice-repo.png)
+
 Once you have a local copy of the files, use _Upload all project files to remote filesystem (sync)_ to copy everything to the microcontroller flash file system.
 
 > There's a lot of extra junk, like a README file, a LICENSE file, and a couple of directories, but bear with me for now.
 
-When the sync is done, enter the REPL prompt with _Enter REPL prompt (repl)_ and reset the microcontroller.
+When the sync is done, enter the REPL prompt with _Enter REPL prompt (repl)_ and reset the microcontroller. You'll be treated to some tongue-in-cheek metric to imperial conversions.
 
-___
+## Using a Source Directory 
+Exit the REPL with _Ctrl+X_ and run _List files on remote filesystem (ls)_ from the serial port context menu.
 
-**Work in progress**
+Look at all the files!
 
-___
+![too-many-files](images/too-many-files.png)
+
+We really only need main.py and freedom.py, the module. But instead, we've polluted our flash file system with all sorts of non-Python junk from the repository.
+
+We can remedy this by creating a directory to hold just the Python source files and setting an option in the MPRemote extension to only upload from that directory.
+
+Start by creating a directory named _src_ under your project folder.
+
+Next, move freedom.py and main.py into that directory.
+
+[py-in-src-dir](images/py-in-src-dir.png)
+
+Once that's done, open the VS Code options for the MPRemote extension. (Press Ctrl+Shift+x and type _MPRemote_ in the search box, then click the gear icon to access settings.)
+
+Enter _src_ in the Src Subdirectory field.
+
+![settings-src-subdir](images/settings-src-subdir.png)
 
 
 ## Installing Required Modules
-You'll be treated to a lovely error message that says, "ImportError: no module named 'aioble'." We'll fix that in the next section.
+Instead of a running program, you'll see a lovely error message that says, "ImportError: no module named 'aioble'." We'll fix that in the next section.
 
 The reason for the error in the previous step is because the project uses Bluetooth and requires the aioble module to be installed. Installation is easy using MicroPython's package manager, mip.
 
