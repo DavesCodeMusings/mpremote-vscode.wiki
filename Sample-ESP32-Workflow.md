@@ -144,7 +144,7 @@ After the program runs, control returns to the REPL prompt. Exit the REPL with C
 ## Using and Enjoying Git Integration
 My whole motivation for creating the MPRemote VS Code extension was to use VS Code's built-in Git functionality with my MicroPython projects. To see how this works, we'll clone a MicroPython project from GitHub.
 
-Start by closing the folder for the current Hello World project. (_File > Close Folder_)
+Start by closing the folder for the current Test project. (_File > Close Folder_)
 
 Next, follow these steps to clone a repository.
 
@@ -152,6 +152,8 @@ Next, follow these steps to clone a repository.
 2. Click _Clone Repository_.
 3. For the repository URL, enter https://github.com/DavesCodeMusings/mpremote-vscode-practice.git
 4. Select a directory on your development to hold the cloned files.
+
+Now you have a copy of all file from the GitHub repo in the local project folder. You can see them in the Explorer pane of VS Code.
 
 ![practice-repo](images/practice-repo.png)
 
