@@ -98,6 +98,8 @@ You should now see _boot.py_ in VS Code's Explorer pane under the name of your p
 
 Operating on single files like this is very inefficient and error prone. In the next section, we'll learn how to copy everything from the project folder to the flash file system with one click.
 
+![download-boot-py-png](images/download-boot-py.png)
+
 ## Syncing Project Files
 Most MicroPython projects will have a boot.py, main.py, and possibly other files. As the example project folder stands right now, it already contains boot.py. So let's create a main.py and then we'll use _Upload all project files to remote filesystem (sync)_ from the context menu to copy it up to the microcontroller.
 
