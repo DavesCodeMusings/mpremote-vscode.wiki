@@ -218,13 +218,13 @@ Here's how:
 3. Enter _aioble_ when prompted for the package name.
 4. Watch the Terminal window for installation progress.
 
-Now, start another REPL prompt and reset the microcontroller. You should see messages about DIY-sensor, Constructing advertising payload, and Packing data. After a minute there will be a message about Going to sleep.
+Now, start another REPL prompt and reset the microcontroller. You should see messages about _Constructing advertising payload_, and _Packing data_. After a minute there will be a message about _Going to sleep_.
 
 ![bthome-debug-output](images/bthome-debug-output.png)
 
 What you're seeing is the debug output from a Bluetooth beacon sending out mocked-up data for temperature and humidity readings. This will repeat every few minutes.
 
-> If you have a Bluetooth scanner app like nRF connect and you're curious, you can see the beacon on your mobile phone.
+> If you have a Bluetooth scanner app like [nRF connect](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp) and you're curious, you can see the beacon on your mobile phone as the device _DIY-sensor_. The sensor becomes unavailable when it goes to sleep, so time your scans accordingly.
 
 Reset the microcontroller and press CTRL+C from the REPL prompt to break out of the program.
 
