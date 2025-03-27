@@ -178,7 +178,7 @@ Start by creating a directory named _src_ under your project folder.
 
 Next, move freedom.py and main.py into that directory.
 
-[py-in-src-dir](images/py-in-src-dir.png)
+![py-in-src-dir](images/py-in-src-dir.png)
 
 Once that's done, open the VS Code options for the MPRemote extension. (Press Ctrl+Shift+x and type _MPRemote_ in the search box, then click the gear icon to access settings.)
 
