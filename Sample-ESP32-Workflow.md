@@ -109,11 +109,15 @@ Create a new Python file in VS Code like the example below.
 print("Hello World!")
 ```
 
+![save-main-py](images/save-main-py.png)
+
 Save the file in your project folder as main.py. Then, use _Upload all project files to remote filesystem (sync)_.
 
 Click OK on the confirmation dialog and watch the terminal window. You'll see a message saying boot.py is up to date and another one showing your main.py being copied.
 
 Now choose _List files on remote filesystem (ls)_ and if you want, _Show contents of a remote file (cat)_, to verify the files are the same.
+
+![sync-and-ls](images/sync-and-ls.png)
 
 ## Running and Debugging Your Code
 There are two ways to run your MicroPython code.
