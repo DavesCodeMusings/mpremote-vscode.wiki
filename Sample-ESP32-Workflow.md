@@ -60,6 +60,10 @@ Next, try the _List files on remote filesystem (ls)_ menu option. Watch the term
 
 To see the contents of boot.py, choose the context menu option for _Show contents of a remote file (cat)_. This command requires a filename, so the VS Code extension will prompt you to select one from a list of files in the current directory. Since there's only boot.py, the choice is simple. Just click on boot.py in the dropdown selection. Watch the terminal window to see the contents displayed.
 
+___
+![cat-file-choice](images/cat-file-choice.png)
+___
+
 Most of the commands work this way. You right-click the serial port to access the context menu and choose what you want to do. If more information is needed, you'll be prompted to select from a list of choices. If an operation is potentially dangerous, you may be asked to say yes to a confirmation dialog.
 
 ## Understanding the Workflow
