@@ -1,5 +1,5 @@
 # Workflow Example using VS Code, MPRemote, and ESPTool
-This document will take you through flashing a new ESP32 with MicroPython and uploading a simple program.
+This document will take you through flashing a new ESP32 with MicroPython and uploading a few simple programs. The device will be flashed a few times, so you'll want to use one that doesn't contain anything important.
 
 ## Prerequisites
 You will need Visual Studio Code installed on your development host, obviously. You will also need the following:
@@ -199,45 +199,38 @@ ___
 ___
 
 ## Installing Required Modules
-In this section, we'll start with another cloned GitHub project. This is also a good chance to test your understanding of what you've learned so far.
+In this section, we'll start with another cloned GitHub project on a freshly flashed ESP32. This is a good chance to review and test your understanding of what you've learned so far.
 
 Here's what you need to do:
-1. Re-flash your ESP32 with MicroPython firmware to start fresh. 
+1. Re-flash your ESP32 with MicroPython firmware to erase all previous files. 
 2. Clone the repository https://github.com/DavesCodeMusings/BTHome-MicroPython.git
-3. Sync all Python files to the ESP32.
+3. Sync all Python files in the project folder's src directory to the ESP32.
 4. Start a REPL prompt.
 5. Reset the ESP32 and watch the output.
 
-Instead of a running program, you'll see a lovely error message that says, "ImportError: no module named 'aioble'." We'll fix that in the next section.
+_Ope!_
 
-The reason for the error in the previous step is because the project uses Bluetooth and requires the aioble module to be installed. Installation is easy using MicroPython's package manager, mip.
+Instead of a running program, you'll see a lovely error message that says, "ImportError: no module named 'aioble'."
+
+The reason for the error is because the project uses Bluetooth and requires the aioble module to be installed. But on this freshly flashed ESP32, there is only the code we've uploaded, nothing else.
+
+Installation of aoible is easy though, using MicroPython's MIP package manager.
 
 Here's how:
-1. Exit the REPL prompt.
+1. Exit the REPL prompt with _Ctrl+X_.
 2. Choose _Install a package on remote filesystem (mip)_ from the serial prot context menu.
 3. Enter _aioble_ when prompted for the package name.
 4. Watch the Terminal window for installation progress.
 
-Now, start a REPL prompt and reset the microcontroller. You should see messages about DIY-sensor, Constructing advertising payload, and Packing data. After a minute there will be a message about Going to sleep.
+Now, start another REPL prompt and reset the microcontroller. You should see messages about DIY-sensor, Constructing advertising payload, and Packing data. After a minute there will be a message about Going to sleep.
 
-What you're seeing is the debug output from a Bluetooth beacon sending out mocked up data for temperature and humidity readings. This will repeat every few minutes.
+![bthome-debug-output](images/bthome-debug-output.png)
+
+What you're seeing is the debug output from a Bluetooth beacon sending out mocked-up data for temperature and humidity readings. This will repeat every few minutes.
+
+> If you have a Bluetooth scanner app like nRF connect and you're curious, you can see the beacon on your mobile phone.
 
 Reset the microcontroller and press CTRL+C from the REPL prompt to break out of the program.
-
-## Organizing Source Files
-When we used the _Upload all project files to remote filesystem (sync)_ feature to copy files, we got a lot of things we didn't want. In fact, we really only need bthome.py and main.py to run the demo program.
-
-The extension has an option to help with this. See below for details.
-
-1. Open the Extension pane by clicking the navigation icon or press _Ctrl+Shift+X_.
-2. Search for _MPRemote_
-3. Click on the gear icon and choose _Settings_
-
-In the options for the MPRemote VS Code extension, you will see MPRemote: Src subdirectory. Whatever you enter here will be used as the base directory for any uploads.
-
-Using the BTHome-MicroPython project as an example, you could create a _src_ directory in the project folder and move main.py and bthome.py into the new src directory. Then enter "src" in the text field for _MPRemote: Src subdirectory_.
-
-Next time you use _Upload all project files to remote filesystem (sync)_, watch the Terminal window. You'll see a directory change (cd) to the src subdirectory in your project folder before the files are uploaded. If you organize your project files this way, you can avoid all the extra clutter on your microcontroller's flash file system.
 
 ## Next Steps
 Rather than cloning and running sample code, you'll probably be writing your own MicroPython and publishing it to your own GitHub repository. Using VS Code's built-in git functionality makes this easy. Using the ESPTool and MPRemote VS Code extensions makes development and debugging a point and click process. Once you're done, commit your changes and push to your repository.
