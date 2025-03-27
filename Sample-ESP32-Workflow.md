@@ -103,17 +103,19 @@ Operating on single files like this is very inefficient and error prone. In the 
 ## Syncing Project Files
 Most MicroPython projects will have a boot.py, main.py, and possibly other files. As the example project folder stands right now, it already contains boot.py. So let's create a main.py and then we'll use _Upload all project files to remote filesystem (sync)_ from the context menu to copy it up to the microcontroller.
 
-Create a new Python file in VS Code like the example below.
+First, create a new Python file in VS Code like the example below.
 
 ```
 print("Hello World!")
 ```
 
-Save the file in your project folder as main.py.
+Then, save the file in your project folder as main.py.
 
 ![save-main-py](images/save-main-py.png)
 
-Then, use _Upload all project files to remote filesystem (sync)_.
+Finally, use _Upload all project files to remote filesystem (sync)_.
+
+![sync-all-files](images/sync-all-files.png)
 
 Click OK on the confirmation dialog and watch the terminal window. You'll see a message saying boot.py is up to date and another one showing your main.py being copied.
 
