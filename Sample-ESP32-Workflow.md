@@ -157,7 +157,7 @@ Now you have a copy of all file from the GitHub repo in the local project folder
 
 ![practice-repo](images/practice-repo.png)
 
-Once you have a local copy of the files, use _Upload all project files to remote filesystem (sync)_ to copy everything to the microcontroller flash file system.
+With these files on your development workstation, you can use _Upload all project files to remote filesystem (sync)_ to copy everything to the microcontroller flash file system.
 
 > There's a lot of extra junk, like a README file, a LICENSE file, and a couple of directories, but bear with me for now.
 
