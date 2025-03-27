@@ -208,7 +208,7 @@ Here's what you need to do:
 4. Start a REPL prompt.
 5. Reset the ESP32 and watch the output.
 
-_Ope!_
+**_Ope!_**
 
 Instead of a running program, you'll see a lovely error message that says, "ImportError: no module named 'aioble'."
 
@@ -232,9 +232,9 @@ What you're seeing is the debug output from a Bluetooth beacon sending out mocke
 
 Reset the microcontroller and press CTRL+C from the REPL prompt to break out of the program.
 
-## Next Steps
-Rather than cloning and running sample code, you'll probably be writing your own MicroPython and publishing it to your own GitHub repository. Using VS Code's built-in git functionality makes this easy. Using the ESPTool and MPRemote VS Code extensions makes development and debugging a point and click process. Once you're done, commit your changes and push to your repository.
+## Wrapping Up
+That was the last sample project. You can reflash your ESP32 and delete any VS Code project folders you created for the exercises. Hopefully you've learned how to use the MPRemote VS Code extension to give you an easy, point and click workflow for your MicroPython projects.
 
-Consider setting the src directory in the extension's options to organize your code and avoid cluttering your flash file system.
+If you find bugs or have suggestions for enhancements, open a [GitHub issue for the project](https://github.com/DavesCodeMusings/mpremote-vscode/issues).
 
-Explore the other extension options in VS Code to customize your experience and easy your workflow. Serial port skip is a handy option if you are continuously prompted for non-MicroPython devices plugged into your development host.
+Happy coding!
