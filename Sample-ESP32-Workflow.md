@@ -82,7 +82,11 @@ Here are the steps to get started:
 2. Click the New Folder button and name your directory with the project's name.
 3. Select the folder to open it in VS Code.
 
-This is where all your MicroPython source files will be stored. When you later use _Upload all project files..._ from the context menu, the entire cntents of this directory will be recursively uploaded. That means if you include a README.TXT, that file will end up on the flash filesystem as well.
+This is where all your MicroPython source files will be stored. When you later use _Upload all project files..._ from the context menu, the entire cntents of this directory will be recursively uploaded.
+
+For now, you can name the project folder _test_ or some other temporary name.
+
+![test-project-folder](images/test-project-folder.png)
 
 ## Downloading boot.py
 With an empty project folder, there is a mismatch between what's stored on the development host and what's on the microcontroller's flash file system. It's only one file, boot.py. It was created automatically when MicroPython was flashed to the device. For the sake of consistency, we'll start by copying that file to the development host's project directory.
