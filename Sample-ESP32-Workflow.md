@@ -45,16 +45,16 @@ First, you will see a file chooser dialog box asking you to select the firmware 
 
 Next, you'll see a confirmation dialog asking you to confirm overwriting the device. Choose _Overwrite_ to start the flash process.
 
-Finally, you will see the command running in the terminal window along with the progress of the flash erase and write steps.
+Finally, you will see the command running in the Terminal window along with the progress of the flash erase and write steps.
 
 ## Navigating the Microcontroller Device
 Once you have MicroPython on your ESP32, you can interact with it using the commands provided by MPRemote. To do this with the VS Code extension, use the serial port context menu, just like you did when flashing the device.
 
-Start with something simple, like _Get MicroPython firmware version_. Select this option from the context menu choices and watch the terminal. You will see the MPRemote command running along with its output telling you the version of MicroPython.
+Start with something simple, like _Get MicroPython firmware version_. Select this option from the context menu choices and watch the Terminal. You will see the MPRemote command running along with its output telling you the version of MicroPython.
 
-Next, try the _List files on remote filesystem (ls)_ menu option. Watch the terminal output and you'll see a directory listing. On a freshly flashed microcontroller, you will probably only see _boot.py_
+Next, try the _List files on remote filesystem (ls)_ menu option. Watch the Terminal output and you'll see a directory listing. On a freshly flashed microcontroller, you will probably only see _boot.py_
 
-To see the contents of boot.py, choose the context menu option for _Show contents of a remote file (cat)_. This command requires a filename, so the VS Code extension will prompt you to select one from a list of files in the current directory. Since there's only boot.py, the choice is simple. Just click on boot.py in the dropdown selection. Watch the terminal window to see the contents displayed.
+To see the contents of boot.py, choose the context menu option for _Show contents of a remote file (cat)_. This command requires a filename, so the VS Code extension will prompt you to select one from a list of files in the current directory. Since there's only boot.py, the choice is simple. Just click on boot.py in the dropdown selection. Watch the Terminal window to see the contents displayed.
 
 ![cat-file-choice](images/cat-file-choice.png)
 
@@ -117,7 +117,7 @@ Finally, use the serial port context menu to select _Upload all project files to
 
 ![sync-all-files](images/sync-all-files.png)
 
-Click OK on the confirmation dialog and watch the terminal window. You'll see a message saying boot.py is up to date and another one showing your main.py being copied.
+Click OK on the confirmation dialog and watch the Terminal window. You'll see a message saying boot.py is up to date and another one showing your main.py being copied.
 
 Now choose _List files on remote filesystem (ls)_ and if you want, _Show contents of a remote file (cat)_, to verify the files are the same.
 
@@ -126,16 +126,16 @@ Now choose _List files on remote filesystem (ls)_ and if you want, _Show content
 ## Running and Debugging Your Code
 There are two ways to run your MicroPython code.
 
-For simple projects like the Hello World example that only contains main.py, you can right-click on anywhere in the VS Code editor pane and choose _MPRemote > Run file on demote device (run)_ from the context menu. Do this now and watch the terminal window for output.
+For simple projects like the Hello World example that only contains main.py, you can right-click on anywhere in the VS Code editor pane and choose _MPRemote > Run file on demote device (run)_ from the context menu. Do this now and watch the Terminal window for output.
 
 ![run-on-remote-device](images/run-on-remote-device.png)
 
 For more complex project that make use of multiple files, you can start a REPL prompt and reset the microcontroller. Try it by following the steps below.
 
 1. Choose _Enter REPL prompt (repl)_ from the serial port context menu.
-2. Note how the terminal window indicates you are connected to MicroPython on the serial port.
+2. Note how the Terminal window indicates you are connected to MicroPython on the serial port.
 3. Reset your microcontroller with the reset button.
-4. Watch the terminal window for boot-up messages and the Hello World output.
+4. Watch the Terminal window for boot-up messages and the Hello World output.
 
 ![repl-hello-world](images/repl-hello-world.png)
 
@@ -186,6 +186,13 @@ Enter _src_ in the Src Subdirectory field.
 
 ![settings-src-subdir](images/settings-src-subdir.png)
 
+Now, run the _Upload all project files to remote filesystem (sync)_ again and watch the Terminal window. Notice how the project subdirectoy _src_ is used and only the two files: freedom.py and main.py are considered for uploading.
+
+![only-src-files](images/only-src-files.png)
+
+___
+**Under construction from here on down!***
+___
 
 ## Installing Required Modules
 Instead of a running program, you'll see a lovely error message that says, "ImportError: no module named 'aioble'." We'll fix that in the next section.
@@ -196,7 +203,7 @@ Here's how:
 1. Exit the REPL prompt.
 2. Choose _Install a package on remote filesystem (mip)_ from the serial prot context menu.
 3. Enter _aioble_ when prompted for the package name.
-4. Watch the terminal window for installation progress.
+4. Watch the Terminal window for installation progress.
 
 Now, start a REPL prompt and reset the microcontroller. You should see messages about DIY-sensor, Constructing advertising payload, and Packing data. After a minute there will be a message about Going to sleep.
 
@@ -217,7 +224,7 @@ In the options for the MPRemote VS Code extension, you will see MPRemote: Src su
 
 Using the BTHome-MicroPython project as an example, you could create a _src_ directory in the project folder and move main.py and bthome.py into the new src directory. Then enter "src" in the text field for _MPRemote: Src subdirectory_.
 
-Next time you use _Upload all project files to remote filesystem (sync)_, watch the terminal window. You'll see a directory change (cd) to the src subdirectory in your project folder before the files are uploaded. If you organize your project files this way, you can avoid all the extra clutter on your microcontroller's flash file system.
+Next time you use _Upload all project files to remote filesystem (sync)_, watch the Terminal window. You'll see a directory change (cd) to the src subdirectory in your project folder before the files are uploaded. If you organize your project files this way, you can avoid all the extra clutter on your microcontroller's flash file system.
 
 ## Next Steps
 Rather than cloning and running sample code, you'll probably be writing your own MicroPython and publishing it to your own GitHub repository. Using VS Code's built-in git functionality makes this easy. Using the ESPTool and MPRemote VS Code extensions makes development and debugging a point and click process. Once you're done, commit your changes and push to your repository.
