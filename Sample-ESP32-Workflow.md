@@ -34,18 +34,14 @@ Access the VS Code Explorer pane by clicking the files icon or using the _Ctrl+S
 
 Right-click on the serial port to see the available options on the context menu.
 
-___
 ![serial-port-context-menu](images/serial-port-context-menu.png)
-___
 
 ## Flashing with MicroPython
 With the ESPTool VS Code extension installed, one of the options on the serial port context menu is _Write firmware file (write_flash)_ . Choose this option to prepare the ESP32 with a new MicroPython firmware image.
 
 First, you will see a file chooser dialog box asking you to select the firmware image. Once you have chosen the image file, you'll see a prompt to select flash offset address. Choices are either 0x0 or 0x1000 and depends on the microcontroller hardware. Original ESP32s use an offset of 0x1000 and that's what is chosen in this example.
 
-___
 ![flash-offset](images/flash-offest.png)
-___
 
 Next, you'll see a confirmation dialog asking you to confirm overwriting the device. Choose _Overwrite_ to start the flash process.
 
@@ -60,9 +56,7 @@ Next, try the _List files on remote filesystem (ls)_ menu option. Watch the term
 
 To see the contents of boot.py, choose the context menu option for _Show contents of a remote file (cat)_. This command requires a filename, so the VS Code extension will prompt you to select one from a list of files in the current directory. Since there's only boot.py, the choice is simple. Just click on boot.py in the dropdown selection. Watch the terminal window to see the contents displayed.
 
-___
 ![cat-file-choice](images/cat-file-choice.png)
-___
 
 Most of the commands work this way. You right-click the serial port to access the context menu and choose what you want to do. If more information is needed, you'll be prompted to select from a list of choices. If an operation is potentially dangerous, you may be asked to say yes to a confirmation dialog.
 
