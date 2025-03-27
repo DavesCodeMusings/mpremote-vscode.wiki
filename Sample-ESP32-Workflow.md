@@ -168,7 +168,7 @@ Look at all the files!
 
 ![too-many-files](images/too-many-files.png)
 
-We really only need main.py and freedom.py, the module. But instead, we've polluted our flash file system with all sorts of non-Python junk from the repository.
+We really only need main.py and freedom.py to develop and test the module code on the microcontroller. But instead, we've polluted our flash file system with all sorts of non-Python junk from the repository.
 
 We can remedy this by creating a directory to hold just the Python source files and setting an option in the MPRemote extension to only upload from that directory.
 
