@@ -214,7 +214,7 @@ Installation of aoible is easy though, using MicroPython's MIP package manager.
 
 Here's how:
 1. Exit the REPL prompt with _Ctrl+X_.
-2. Choose _Install a package on remote filesystem (mip)_ from the serial prot context menu.
+2. Choose _Install a package on remote filesystem (mip)_ from the serial port context menu.
 3. Enter _aioble_ when prompted for the package name.
 4. Watch the Terminal window for installation progress.
 
